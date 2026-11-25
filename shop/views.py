@@ -210,9 +210,16 @@ def inquiry(request):
             raise ValueError('Одно из изделий недоступно. Обновите подборку.')
     except (ValueError, TypeError, AttributeError, ValidationError, KeyError):
         return JsonResponse({'error': 'Проверьте имя, email, согласие и состав обращения. Пожелания — до 3000 знаков.'}, status=400)
+    if getattr(settings,'REVIEW_COPY',False) and not email.endswith('@example.com'):
+        return JsonResponse({'error':'Для теста используйте адрес на example.com.'},status=400)
+    if getattr(settings,'REQUIRE_VERIFIED_QUOTES',False) and request_type=='quote_request':
+        from .portal_views import current_client
+        client=current_client(request)
+        if not client or not client.verified_at or client.email!=email:
+            return JsonResponse({'error':'Сначала подтвердите email и вернитесь к сохранённому выбору.'},status=403)
     from .notifications import is_acceptance_email
     acceptance=is_acceptance_email(email)
-    synthetic = acceptance or data.get('synthetic') is True and not settings.PUBLIC_RELEASE
+    synthetic = bool(getattr(settings,'REVIEW_COPY',False)) or acceptance or data.get('synthetic') is True and not settings.PUBLIC_RELEASE
     if synthetic and not acceptance and not email.endswith('@example.com'):
         return JsonResponse({'error': 'Для теста используйте адрес на example.com.'}, status=400)
     if not settings.REAL_INQUIRIES_ENABLED and not synthetic:

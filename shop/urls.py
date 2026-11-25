@@ -1,7 +1,12 @@
 from django.urls import path
 from django.views.generic import RedirectView
-from . import views, portal_views, terms_views, photo_preview_views
+from . import views, portal_views, terms_views, photo_preview_views, review_flow
 urlpatterns = [
+    path('api/quote-drafts/',review_flow.create_draft,name='quote_draft_create'),
+    path('requests/<uuid:draft_id>/',review_flow.quote_review,name='quote_review'),
+    path('account/access/<uuid:link_id>/resend/',review_flow.resend,name='account_access_resend'),
+    path('review/mailbox/',review_flow.mailbox,name='review_mailbox'),
+    path('review/journal/',review_flow.journal,name='review_journal'),
     path('preview/worn-photos/', photo_preview_views.worn_photos, name='worn_photo_preview'),
     path('terms/revisions/<uuid:revision_id>/',terms_views.revision,name='terms_revision'),
     path('terms/preview/<uuid:revision_id>/',terms_views.preview,name='terms_preview'),
@@ -10,14 +15,14 @@ urlpatterns = [
     path('production/',views.editorial,{'kind':'production'},name='production'),
     path('materials/<int:material_id>/image/',views.editorial_image,name='editorial_image'),
     path('materials/<int:material_id>/second/',views.editorial_image,{'second':True},name='editorial_second'),
-    path('account/login/', portal_views.sign_in, name='account_login'),
-    path('account/access/<uuid:link_id>/', portal_views.access, name='account_access'),
+    path('account/login/', review_flow.sign_in, name='account_login'),
+    path('account/access/<uuid:link_id>/', review_flow.access, name='account_access'),
     path('account/', portal_views.account, name='account'),
     path('account/inquiries/<uuid:inquiry_id>/', portal_views.detail, name='account_detail'),
     path('account/documents/<uuid:document_id>/', portal_views.document, name='account_document'),
     path('account/logout/', portal_views.sign_out, name='account_logout'),
     path('personalization/', views.personalization, name='personalization'),
-path('', views.home, name='home'), path('catalog/', views.catalog, name='catalog'),
+path('', review_flow.home, name='home'), path('catalog/', views.catalog, name='catalog'),
     path('jewelry/<slug:slug>/', views.product, name='product'), path('selection/', views.selection, name='selection'),
     path('privacy/', views.privacy, name='privacy'), path('api/inquiries/', views.inquiry, name='inquiry'),
     path('api/products/', views.public_products),

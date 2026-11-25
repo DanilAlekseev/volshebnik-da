@@ -304,12 +304,31 @@
     if (mode === 'selection' && !saved.size) {toast('Сначала сохраните украшение в избранное.'); return;}
     if (mode === 'direct' && !products.has(requestUid)) {toast('Не удалось определить изделие. Обновите страницу.'); return;}
     requestType = button.dataset.requestType || (mode === 'direct' ? 'quote_request' : 'discuss_gift');
+    if(requestType==='quote_request'){
+      if(button.dataset.quoteBusy==='true')return;
+      button.dataset.quoteBusy='true';button.disabled=true;
+      try{
+        const selected=mode==='direct'?[requestUid]:[...saved];
+        const selection={items:selected.map(uid=>({uid,note:notes.get(uid)||''})),source_path:location.pathname};
+        const signature=JSON.stringify(selection);let prior=null;
+        try{prior=JSON.parse(sessionStorage.getItem('davolshebnik-quote-intent')||'null');}catch(_){}
+        const key=prior&&prior.signature===signature?prior.key:crypto.randomUUID();
+        try{sessionStorage.setItem('davolshebnik-quote-intent',JSON.stringify({signature,key}));}catch(_){}
+        const response=await fetch('/api/quote-drafts/',{method:'POST',headers:{'Content-Type':'application/json','X-CSRFToken':$('#inquiry-form [name=csrfmiddlewaretoken]').value},body:JSON.stringify({...selection,intent_key:key})});
+        const data=await response.json();if(!response.ok)throw Error(data.error||'Не удалось сохранить выбор.');
+        location.assign(data.url);
+      }catch(error){toast(error.message||'Нет связи. Пожелания остаются в карточке. Попробуйте ещё раз.');}
+      finally{button.disabled=false;delete button.dataset.quoteBusy;}
+      return;
+    }
+
     const intent = requestType + ':' + mode + ':' + (mode === 'direct' ? requestUid : mode === 'selection' ? [...saved].sort().join(',') : '');
     if (intent !== lastIntent) {requestKey = null; submittedPayload = '';}
     lastIntent = intent;
     const form = $('#inquiry-form'); form.hidden = false; $('[data-form-success]').hidden = true; $('[data-form-error]').hidden = true;
     $('#inquiry-title').textContent = requestType === 'quote_request' ? 'Запросить расчёт' : mode === 'selection' ? 'Обсудить избранное' : 'Обсудить подарок';
     $('.gift-fields').hidden = requestType !== 'discuss_gift';
+    if(mode==='general'){form.elements.recipient.value='';form.elements.budget.value='';}
     form.elements.occasion.value = button.dataset.occasion || '';
     fillItems(mode === 'direct' ? [requestUid] : mode === 'selection' ? [...saved] : []);
     if (document.body.dataset.mailOnly === 'true') form.hidden = true;

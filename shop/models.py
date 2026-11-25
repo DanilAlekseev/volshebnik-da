@@ -177,3 +177,5 @@ from .terms_models import TermsDocument, TermsRevision, TermsChange
 from .notification_models import DeliveryAttempt
 
 from .club_models import Manufacturer, ManufacturerAccess, ProductionCalendar, ProductionRequest, ProductionOrder, Contract, Payment, ProductionEvent, CRMJob
+
+from .quote_models import QuoteDraft

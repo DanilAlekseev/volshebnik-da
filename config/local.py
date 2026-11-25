@@ -52,3 +52,7 @@ INQUIRY_RECIPIENT = 'manager@example.com'
 ACCEPTANCE_EMAILS = ['manager+client1@example.com','manager+client2@example.com']
 RETAILCRM_ENABLED = RETAILCRM_ACCOUNT_VERIFIED = RETAILCRM_ALLOW_SYNTHETIC = False
 RETAILCRM_URL = RETAILCRM_API_KEY = RETAILCRM_SITE = ''
+
+# Approved-home development branch.
+REVIEW_COPY = True
+REQUIRE_VERIFIED_QUOTES = True

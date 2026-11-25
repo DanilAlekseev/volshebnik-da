@@ -59,7 +59,7 @@ def dispatch(obj,force_test=False):
     status='email_status';attempts='attempts' if link else 'email_attempts';next_field='next_attempt' if link else 'email_next_attempt'
     synthetic,kind,subject,text,recipient,reply_to,url,label=message_data(obj)
     test_email=obj.client.email if link else obj.email if isinstance(obj,Inquiry) else obj.inquiry.email
-    if synthetic and not (force_test and isinstance(obj,Inquiry)) and not is_acceptance_email(test_email):return False
+    if synthetic and not getattr(settings,'REVIEW_COPY',False) and not (force_test and isinstance(obj,Inquiry)) and not is_acceptance_email(test_email):return False
     if link and (obj.used_at or obj.revoked_at or obj.expires_at<=timezone.now() or not obj.client.user.is_active):return False
     if obj.email_status=='sent':return False
     if isinstance(obj,InquiryEvent) and (obj.event_type not in EVENT_TYPES or not obj.client_visible):return False

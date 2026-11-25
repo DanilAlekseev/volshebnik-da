@@ -49,3 +49,13 @@ python manage.py test shop.test_catalog_editorial shop.test_club_v2 shop.test_ph
 [Передача проекта и границы версий](docs/HANDOFF.md) · [Архитектура](docs/project/ARCHITECTURE.md) · [Недостающие бизнес-данные](docs/project/OWNER_INPUTS.md).
 
 Рабочий сайт не публикуется автоматически из GitHub. Серверные настройки и ключи надо настраивать отдельно; локальные settings не предназначены для публикации.
+
+## Проверка новой главной
+
+В этой ветке главная новая. `/review/mailbox/` — локальный перехватчик писем; `/review/journal/` — счётчики черновиков, заявок и участия. Они доступны только в локальной среде.
+
+```sh
+python manage.py test shop.test_home_review --noinput
+```
+
+Восемь сцен и reduced motion уже реализованы. Файлы в `design/prototype-v4` — исходный демонстрационный прототип, не приложение с реальной почтой. Главная и серверные сценарии реализованы в `templates/shop/home_approved.html`, `static/home-approved.*`, `shop/review_flow.py`. `config/review_settings.py` здесь переносимый alias локальных настроек, а не настройки нашего сервера.
