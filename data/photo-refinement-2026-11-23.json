@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-23",
+  "changes": [
+    {
+      "image_id": 109,
+      "uid": "moroz-c83172a089c5995e99b1",
+      "sku": "К151БПЖ9",
+      "expected_path": "399c849f72a86863e1b3e7a431fe27d91c963a721838b191fe03fbb0138d3ab0.webp",
+      "after": {
+        "caption": "",
+        "path": "544d494e47991fa11deb01800e1affdb8c3c525328f2108116fdca8564337e1a.webp",
+        "sha256": "544d494e47991fa11deb01800e1affdb8c3c525328f2108116fdca8564337e1a",
+        "width": 1254,
+        "height": 1254,
+        "original_url": "https://davolshebnik.ru/media/544d494e47991fa11deb01800e1affdb8c3c525328f2108116fdca8564337e1a.webp#retouched-from=399c849f72a86863e1b3e7a431fe27d91c963a721838b191fe03fbb0138d3ab0"
+      },
+      "method": "imagegen conservative retouch, transparent background; visual comparison",
+      "key": "yellow-princess"
+    },
+    {
+      "image_id": 90,
+      "uid": "moroz-a3eeca27a827104b3e9a",
+      "sku": "С152БГ26.1",
+      "expected_path": "c6f4a58bb69e181a64b1cd5a942c73c0e8205358d38c815d3489cd610a0c29a9.webp",
+      "after": {
+        "caption": "",
+        "path": "89863f3cd4fd82379eee831e7df6e9720c81ecc7abbf5a4a8710aab1d236f282.webp",
+        "sha256": "89863f3cd4fd82379eee831e7df6e9720c81ecc7abbf5a4a8710aab1d236f282",
+        "width": 1254,
+        "height": 1254,
+        "original_url": "https://davolshebnik.ru/media/89863f3cd4fd82379eee831e7df6e9720c81ecc7abbf5a4a8710aab1d236f282.webp#retouched-from=c6f4a58bb69e181a64b1cd5a942c73c0e8205358d38c815d3489cd610a0c29a9"
+      },
+      "method": "imagegen conservative retouch, transparent background; visual comparison",
+      "key": "pear-drops"
+    },
+    {
+      "image_id": 87,
+      "uid": "moroz-581dd72e140131961b89",
+      "sku": "С172БГКБ3115 / С172БГКБ312 / С172БГКБ313",
+      "expected_path": "e22ed3cc6a05795359708d3ca7f9c22498bf2ebd1eaadbaf7c5b9c51a32f4121.webp",
+      "after": {
+        "caption": "",
+        "path": "dcd2cdba2db321c7c66745b223bdbf52f3c74016b59c52bae93793db71444afc.webp",
+        "sha256": "dcd2cdba2db321c7c66745b223bdbf52f3c74016b59c52bae93793db71444afc",
+        "width": 1254,
+        "height": 1254,
+        "original_url": "https://davolshebnik.ru/media/dcd2cdba2db321c7c66745b223bdbf52f3c74016b59c52bae93793db71444afc.webp#retouched-from=e22ed3cc6a05795359708d3ca7f9c22498bf2ebd1eaadbaf7c5b9c51a32f4121"
+      },
+      "method": "imagegen conservative retouch, transparent background; visual comparison",
+      "key": "round-pear-earrings"
+    },
+    {
+      "image_id": 113,
+      "uid": "moroz-0366531f86b228391682",
+      "sku": "К151ББ05",
+      "expected_path": "e2d0e9f28733548553977986ba11242870fa96414349f556fe563c902b03009c.webp",
+      "after": {
+        "caption": "",
+        "path": "221a4320b030b4ab047ae383d868cf4cf41415be9b32ccffe91194b526bd5869.webp",
+        "sha256": "221a4320b030b4ab047ae383d868cf4cf41415be9b32ccffe91194b526bd5869",
+        "width": 1254,
+        "height": 1254,
+        "original_url": "https://davolshebnik.ru/media/221a4320b030b4ab047ae383d868cf4cf41415be9b32ccffe91194b526bd5869.webp#retouched-from=e2d0e9f28733548553977986ba11242870fa96414349f556fe563c902b03009c"
+      },
+      "method": "imagegen conservative retouch, transparent background; visual comparison",
+      "key": "classic-solitaire"
+    }
+  ]
+}

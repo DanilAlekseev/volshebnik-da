@@ -1,0 +1,32 @@
+from django.urls import path
+from django.views.generic import RedirectView
+from . import views, portal_views, terms_views, photo_preview_views
+urlpatterns = [
+    path('preview/worn-photos/', photo_preview_views.worn_photos, name='worn_photo_preview'),
+    path('terms/revisions/<uuid:revision_id>/',terms_views.revision,name='terms_revision'),
+    path('terms/preview/<uuid:revision_id>/',terms_views.preview,name='terms_preview'),
+    path('stories/<int:material_id>/',views.story_detail,name='story_detail'),
+    path('stories/',views.editorial,{'kind':'story'},name='stories'),
+    path('production/',views.editorial,{'kind':'production'},name='production'),
+    path('materials/<int:material_id>/image/',views.editorial_image,name='editorial_image'),
+    path('materials/<int:material_id>/second/',views.editorial_image,{'second':True},name='editorial_second'),
+    path('account/login/', portal_views.sign_in, name='account_login'),
+    path('account/access/<uuid:link_id>/', portal_views.access, name='account_access'),
+    path('account/', portal_views.account, name='account'),
+    path('account/inquiries/<uuid:inquiry_id>/', portal_views.detail, name='account_detail'),
+    path('account/documents/<uuid:document_id>/', portal_views.document, name='account_document'),
+    path('account/logout/', portal_views.sign_out, name='account_logout'),
+    path('personalization/', views.personalization, name='personalization'),
+path('', views.home, name='home'), path('catalog/', views.catalog, name='catalog'),
+    path('jewelry/<slug:slug>/', views.product, name='product'), path('selection/', views.selection, name='selection'),
+    path('privacy/', views.privacy, name='privacy'), path('api/inquiries/', views.inquiry, name='inquiry'),
+    path('api/products/', views.public_products),
+    path('club/', views.information, {'page': 'club'}, name='club'),
+    path('help/', views.information, {'page': 'help'}, name='help'),
+    path('terms/',terms_views.terms,name='terms'),
+    path('documents/', views.information, {'page': 'documents'}, name='documents'),
+    path('contact/', views.information, {'page': 'contact'}, name='contact'),
+    path('media/<str:filename>', views.media), path('robots.txt', views.robots), path('sitemap.xml', views.sitemap),
+    path('healthz', views.health), path('main', RedirectView.as_view(pattern_name='home', permanent=True)),
+    path('jewelry-catalog', RedirectView.as_view(pattern_name='catalog', permanent=True)),
+    path('catalog-review-v3', RedirectView.as_view(pattern_name='catalog', permanent=True))]

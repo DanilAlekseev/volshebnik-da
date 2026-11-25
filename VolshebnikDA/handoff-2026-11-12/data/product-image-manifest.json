@@ -1,0 +1,229 @@
+{
+  "note": "URL manifest only; image binaries have NOT been downloaded. Product photos must be migrated to controlled storage before decommissioning Tilda.",
+  "assets": [
+    {
+      "product_uid": "921477712992",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3339-3931-4233-b166-613035393361/f33226a3c82d14efb2cc996ad40d90aa.webp",
+      "suggested_filename": "921477712992-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "921477712992",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor6565-6436-4731-b130-303735376564/a41645f76203007fbcabf3f22cd485c6.webp",
+      "suggested_filename": "921477712992-2.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "836580342752",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3332-3863-4432-b865-383462643736/9c81395432dc1a5380595236ec587318.webp",
+      "suggested_filename": "836580342752-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "108604714442",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor6434-3334-4331-a563-666438353534/6910764ff3c9ca0aa11341e5be878ef4.webp",
+      "suggested_filename": "108604714442-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "287837335682",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3130-3433-4563-b639-346564656565/c0f52d655612971bd9fa1f29e6dbe2fe.webp",
+      "suggested_filename": "287837335682-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "945747414892",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor6433-3230-4431-a561-386533336433/a1e90f1c1554e35bfeec0e3bd89ea86a.webp",
+      "suggested_filename": "945747414892-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "373431414553",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3032-6332-4465-b034-633537306637/573cf32f7d912aea0eef12e8d9f63c01.webp",
+      "suggested_filename": "373431414553-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "373431414553",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor6633-3835-4966-a431-653563636439/ad23f2c36f47de4f877ee52a626369c3.webp",
+      "suggested_filename": "373431414553-2.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "336864122612",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3732-3265-4234-b930-393965663563/cb766387551bfffd37ba60c45e23b4ed.webp",
+      "suggested_filename": "336864122612-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "769004035942",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3135-6230-4561-a339-386265356231/42d7caae388dbe35685b04ddbaf0f846.webp",
+      "suggested_filename": "769004035942-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "285791791922",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor6362-3663-4131-b534-333131306463/dd00f40404d2fb4ed72bfefe782f827d.webp",
+      "suggested_filename": "285791791922-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "285791791922",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor6433-6663-4731-b261-346231303730/3b3504270727eecae76169827a69cc0f.webp",
+      "suggested_filename": "285791791922-2.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "970486417692",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3635-3863-4034-b061-373764666236/857fddece72a1434a3a61fcba67bbfe0.webp",
+      "suggested_filename": "970486417692-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "970486417692",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor3334-3933-4130-b130-633239626630/ac5d9fa474153390130280a8b224b803.webp",
+      "suggested_filename": "970486417692-2.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "970486417692",
+      "index": 3,
+      "url": "https://static.tildacdn.com/stor3236-3630-4834-b162-313138356232/89d44452aa6e822e43bf1a512053a3e5.webp",
+      "suggested_filename": "970486417692-3.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "412114513932",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor6533-3965-4831-b136-323837303565/ce294339f58211f67ba9efe045e8aecf.webp",
+      "suggested_filename": "412114513932-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "412114513932",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor6535-6234-4237-b963-623664313238/9cdb20e132a15d4561e930e4facb442e.jpg",
+      "suggested_filename": "412114513932-2.jpg",
+      "downloaded": false
+    },
+    {
+      "product_uid": "135239968252",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor6336-3239-4833-a564-656562633933/c10971bee3a2afd7be8ce8609a69e1ff.webp",
+      "suggested_filename": "135239968252-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "856718114742",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3336-6466-4762-b233-306132616136/42a7269d66ee6ef4b4b1fda7c13ef12f.webp",
+      "suggested_filename": "856718114742-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "856718114742",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor3033-3935-4863-a138-343839346430/12f64aa0eb580ac347090e3726d0867f.webp",
+      "suggested_filename": "856718114742-2.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "960756491822",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3439-3064-4431-b161-373833616266/275155cba30ae78e90df44fdab30bea4.webp",
+      "suggested_filename": "960756491822-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "960756491822",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor3633-6639-4430-a331-333162643232/17cf796117542bca867851afe436da4d.webp",
+      "suggested_filename": "960756491822-2.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "473649449412",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor6137-3465-4534-b836-626238316336/ffe314e42bc3bf92533755d1bf1d2253.webp",
+      "suggested_filename": "473649449412-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "473649449412",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor6634-6538-4261-b564-323363623561/96b29af429f518053196ef56ab044822.webp",
+      "suggested_filename": "473649449412-2.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "826055975612",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3833-6565-4064-a535-343039383031/bf316e319aa429e4828fc82175f5b9ff.webp",
+      "suggested_filename": "826055975612-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "307888467832",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3761-3939-4065-b461-396637373132/dbb20febf2cec54593e2bb5199251c4f.webp",
+      "suggested_filename": "307888467832-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "424433553012",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3130-3435-4331-b736-373836613865/0ec70671cf59971814c1569192bdb8e7.webp",
+      "suggested_filename": "424433553012-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "424433553012",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor3833-3530-4831-b233-383838643866/d224444e99ed541ce2d5e7b80514e832.webp",
+      "suggested_filename": "424433553012-2.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "769940475922",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor3236-3338-4239-a661-656432386439/59190451ff4b45cfd3af6ff1c16c36bc.webp",
+      "suggested_filename": "769940475922-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "769940475922",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor3738-3365-4232-b964-333434666630/a5ae1a1d00247c5bbb6d9dcba19e4143.webp",
+      "suggested_filename": "769940475922-2.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "146499419572",
+      "index": 1,
+      "url": "https://static.tildacdn.com/stor6434-6164-4466-a261-623462313562/2867a9afee5e630524ef2678266a8172.webp",
+      "suggested_filename": "146499419572-1.webp",
+      "downloaded": false
+    },
+    {
+      "product_uid": "146499419572",
+      "index": 2,
+      "url": "https://static.tildacdn.com/stor3236-3630-4834-b162-313138356232/89d44452aa6e822e43bf1a512053a3e5.webp",
+      "suggested_filename": "146499419572-2.webp",
+      "downloaded": false
+    }
+  ]
+}

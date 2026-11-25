@@ -1,0 +1,6 @@
+<article class="product-card{% if product.card_alternate.is_worn_photo %} has-worn-photo{% endif %}" data-uid="{{ product.uid }}" data-title="{{ product.catalogue_name }}" data-price="{{ product.price_label }}" data-url="{{ product.get_absolute_url }}" data-image="{{ product.cover.thumbnail_url }}">
+<button type="button" class="favorite-heart" data-save="{{ product.uid }}" aria-pressed="false" aria-label="Сохранить в избранное: {{ product.title }}" title="Сохранить в избранное">{% include 'shop/icon.html' with icon='heart' %}</button>
+{% include 'shop/card_photography.html' %}
+<div class="product-copy"><a class="product-name" href="{{ product.get_absolute_url }}" data-product-link><span class="card-title">{{ product.catalogue_name }}</span></a><p class="product-material">{{ product.catalogue_description }}</p><p class="product-price">{{ product.price_label }}</p></div></article>
+
+{% if not skip_product_fragment %}<template data-product-fragment="{{ product.get_absolute_url }}">{% include 'shop/product_content.html' %}</template>{% endif %}

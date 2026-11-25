@@ -1,0 +1,130 @@
+{
+  "products": [
+    {
+      "uid": "373431414553",
+      "key": "ring",
+      "label": "Кольцо на руке",
+      "original": {
+        "url": "/media/e49d70a57ff6eb2a89b895fd426f0483000310cf1ed9b33166f8cd8a08d1d6e3.webp",
+        "thumbnail": "/media/e49d70a57ff6eb2a89b895fd426f0483000310cf1ed9b33166f8cd8a08d1d6e3-480.webp",
+        "srcset": "/media/e49d70a57ff6eb2a89b895fd426f0483000310cf1ed9b33166f8cd8a08d1d6e3-480.webp 360w, /media/e49d70a57ff6eb2a89b895fd426f0483000310cf1ed9b33166f8cd8a08d1d6e3-900.webp 675w, /media/e49d70a57ff6eb2a89b895fd426f0483000310cf1ed9b33166f8cd8a08d1d6e3-1440.webp 1080w, /media/e49d70a57ff6eb2a89b895fd426f0483000310cf1ed9b33166f8cd8a08d1d6e3.webp 1500w",
+        "width": 1500,
+        "height": 2000
+      },
+      "looks": [
+        {
+          "url": "/media/05412a2090126d6e027a2eaa1af851f0424e929d7de10aa478323ee6056147f5.webp",
+          "thumbnail": "/media/05412a2090126d6e027a2eaa1af851f0424e929d7de10aa478323ee6056147f5-480.webp",
+          "srcset": "/media/05412a2090126d6e027a2eaa1af851f0424e929d7de10aa478323ee6056147f5-480.webp 360w, /media/05412a2090126d6e027a2eaa1af851f0424e929d7de10aa478323ee6056147f5-900.webp 675w, /media/05412a2090126d6e027a2eaa1af851f0424e929d7de10aa478323ee6056147f5-1440.webp 1080w, /media/05412a2090126d6e027a2eaa1af851f0424e929d7de10aa478323ee6056147f5.webp 1086w",
+          "width": 1086,
+          "height": 1448,
+          "key": "light",
+          "letter": "А",
+          "title": "Светлое",
+          "description": "Мягкий свет, светлый фон с едва заметным бордовым оттенком.",
+          "sha256": "05412a2090126d6e027a2eaa1af851f0424e929d7de10aa478323ee6056147f5",
+          "source_path": ".runtime/media-originals/9c458a9b373180ad070f7a3a91c4d857f9e6ebd84c283f56d8a710872167093f.source",
+          "review_note": ""
+        },
+        {
+          "url": "/media/dcdb768b8e30b8a6bb56a0eec20821a5f0bbc93490a59c2e2aca316ba153c0b4.webp",
+          "thumbnail": "/media/dcdb768b8e30b8a6bb56a0eec20821a5f0bbc93490a59c2e2aca316ba153c0b4-480.webp",
+          "srcset": "/media/dcdb768b8e30b8a6bb56a0eec20821a5f0bbc93490a59c2e2aca316ba153c0b4-480.webp 360w, /media/dcdb768b8e30b8a6bb56a0eec20821a5f0bbc93490a59c2e2aca316ba153c0b4-900.webp 675w, /media/dcdb768b8e30b8a6bb56a0eec20821a5f0bbc93490a59c2e2aca316ba153c0b4-1440.webp 1080w, /media/dcdb768b8e30b8a6bb56a0eec20821a5f0bbc93490a59c2e2aca316ba153c0b4.webp 1086w",
+          "width": 1086,
+          "height": 1448,
+          "key": "editorial",
+          "letter": "Б",
+          "title": "Глубокий бордовый",
+          "description": "Глубокий фон и более выраженный объём света и тени.",
+          "sha256": "dcdb768b8e30b8a6bb56a0eec20821a5f0bbc93490a59c2e2aca316ba153c0b4",
+          "source_path": ".runtime/media-originals/c8e2c22ea45fcb0a6977fdc16e1b544a95d4c62cbbd4c6eb34781c91e07c4eec.source",
+          "review_note": ""
+        }
+      ]
+    },
+    {
+      "uid": "412114513932",
+      "key": "pendant",
+      "label": "Подвеска на шее",
+      "original": {
+        "url": "/media/da270089920fa48acac9ee0e5c6f295a3cffab96e13d85ab88103be6c80e4a5a.webp",
+        "thumbnail": "/media/da270089920fa48acac9ee0e5c6f295a3cffab96e13d85ab88103be6c80e4a5a-480.webp",
+        "srcset": "/media/da270089920fa48acac9ee0e5c6f295a3cffab96e13d85ab88103be6c80e4a5a-480.webp 360w, /media/da270089920fa48acac9ee0e5c6f295a3cffab96e13d85ab88103be6c80e4a5a-900.webp 675w, /media/da270089920fa48acac9ee0e5c6f295a3cffab96e13d85ab88103be6c80e4a5a-1440.webp 1080w, /media/da270089920fa48acac9ee0e5c6f295a3cffab96e13d85ab88103be6c80e4a5a.webp 1500w",
+        "width": 1500,
+        "height": 2000
+      },
+      "looks": [
+        {
+          "url": "/media/a3ee6c35f8e85835b179341ec0b6229697e2545ee64fd03cdf0acbbd2759810a.webp",
+          "thumbnail": "/media/a3ee6c35f8e85835b179341ec0b6229697e2545ee64fd03cdf0acbbd2759810a-480.webp",
+          "srcset": "/media/a3ee6c35f8e85835b179341ec0b6229697e2545ee64fd03cdf0acbbd2759810a-480.webp 360w, /media/a3ee6c35f8e85835b179341ec0b6229697e2545ee64fd03cdf0acbbd2759810a-900.webp 675w, /media/a3ee6c35f8e85835b179341ec0b6229697e2545ee64fd03cdf0acbbd2759810a-1440.webp 1080w, /media/a3ee6c35f8e85835b179341ec0b6229697e2545ee64fd03cdf0acbbd2759810a.webp 1086w",
+          "width": 1086,
+          "height": 1448,
+          "key": "light",
+          "letter": "А",
+          "title": "Светлое",
+          "description": "Мягкий свет, светлый фон с едва заметным бордовым оттенком.",
+          "sha256": "a3ee6c35f8e85835b179341ec0b6229697e2545ee64fd03cdf0acbbd2759810a",
+          "source_path": ".runtime/media-originals/bc1efbae03cd0d5f4eda818b4274380af298c26ef1c94899e300262eb91e1bf9.source",
+          "review_note": ""
+        },
+        {
+          "url": "/media/4998ec21d9dacd0f4faa2a0b8aaf2a5a876ffddade3b7ec307c878027bf211eb.webp",
+          "thumbnail": "/media/4998ec21d9dacd0f4faa2a0b8aaf2a5a876ffddade3b7ec307c878027bf211eb-480.webp",
+          "srcset": "/media/4998ec21d9dacd0f4faa2a0b8aaf2a5a876ffddade3b7ec307c878027bf211eb-480.webp 360w, /media/4998ec21d9dacd0f4faa2a0b8aaf2a5a876ffddade3b7ec307c878027bf211eb-900.webp 675w, /media/4998ec21d9dacd0f4faa2a0b8aaf2a5a876ffddade3b7ec307c878027bf211eb-1440.webp 1080w, /media/4998ec21d9dacd0f4faa2a0b8aaf2a5a876ffddade3b7ec307c878027bf211eb.webp 1086w",
+          "width": 1086,
+          "height": 1448,
+          "key": "editorial",
+          "letter": "Б",
+          "title": "Глубокий бордовый",
+          "description": "Глубокий фон и более выраженный объём света и тени.",
+          "sha256": "4998ec21d9dacd0f4faa2a0b8aaf2a5a876ffddade3b7ec307c878027bf211eb",
+          "source_path": ".runtime/media-originals/77a340b38e752ac9693f713b2b18ca8d2aa95ae19911d4fff7c214225564c9a5.source",
+          "review_note": ""
+        }
+      ]
+    },
+    {
+      "uid": "146499419572",
+      "key": "earrings",
+      "label": "Серьги",
+      "original": {
+        "url": "/media/a4ec70b6f3f4788421250f45e80de0f10696b383e64a009ba85043ef0321e328.webp",
+        "thumbnail": "/media/a4ec70b6f3f4788421250f45e80de0f10696b383e64a009ba85043ef0321e328-480.webp",
+        "srcset": "/media/a4ec70b6f3f4788421250f45e80de0f10696b383e64a009ba85043ef0321e328-480.webp 360w, /media/a4ec70b6f3f4788421250f45e80de0f10696b383e64a009ba85043ef0321e328-900.webp 675w, /media/a4ec70b6f3f4788421250f45e80de0f10696b383e64a009ba85043ef0321e328-1440.webp 1080w, /media/a4ec70b6f3f4788421250f45e80de0f10696b383e64a009ba85043ef0321e328.webp 1500w",
+        "width": 1500,
+        "height": 2000
+      },
+      "looks": [
+        {
+          "url": "/media/98852cec144063d04a4d7f93daf63cae20ee1434df88289659eae31ca6dad974.webp",
+          "thumbnail": "/media/98852cec144063d04a4d7f93daf63cae20ee1434df88289659eae31ca6dad974-480.webp",
+          "srcset": "/media/98852cec144063d04a4d7f93daf63cae20ee1434df88289659eae31ca6dad974-480.webp 360w, /media/98852cec144063d04a4d7f93daf63cae20ee1434df88289659eae31ca6dad974-900.webp 675w, /media/98852cec144063d04a4d7f93daf63cae20ee1434df88289659eae31ca6dad974-1440.webp 1080w, /media/98852cec144063d04a4d7f93daf63cae20ee1434df88289659eae31ca6dad974.webp 1086w",
+          "width": 1086,
+          "height": 1448,
+          "key": "light",
+          "letter": "А",
+          "title": "Светлое",
+          "description": "Мягкий свет, светлый фон с едва заметным бордовым оттенком.",
+          "sha256": "98852cec144063d04a4d7f93daf63cae20ee1434df88289659eae31ca6dad974",
+          "source_path": ".runtime/media-originals/925bb6809cf3a118ff9e484301c118d391aca4421614f168f1fbed2ce8d85300.source",
+          "review_note": ""
+        },
+        {
+          "url": "/media/f10a2f37c11eed40a1c71eb352e15d3fcb20aabc1d6dbcad2265e1a37508c37c.webp",
+          "thumbnail": "/media/f10a2f37c11eed40a1c71eb352e15d3fcb20aabc1d6dbcad2265e1a37508c37c-480.webp",
+          "srcset": "/media/f10a2f37c11eed40a1c71eb352e15d3fcb20aabc1d6dbcad2265e1a37508c37c-480.webp 360w, /media/f10a2f37c11eed40a1c71eb352e15d3fcb20aabc1d6dbcad2265e1a37508c37c-900.webp 675w, /media/f10a2f37c11eed40a1c71eb352e15d3fcb20aabc1d6dbcad2265e1a37508c37c-1440.webp 1080w, /media/f10a2f37c11eed40a1c71eb352e15d3fcb20aabc1d6dbcad2265e1a37508c37c.webp 1086w",
+          "width": 1086,
+          "height": 1448,
+          "key": "editorial",
+          "letter": "Б",
+          "title": "Глубокий бордовый",
+          "description": "Глубокий фон и более выраженный объём света и тени.",
+          "sha256": "f10a2f37c11eed40a1c71eb352e15d3fcb20aabc1d6dbcad2265e1a37508c37c",
+          "source_path": ".runtime/media-originals/dc07b8178553096aa40d1b07df0fe33a0c08627c4595dd9be799dd1fb00d5e7b.source",
+          "review_note": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+<nav class="product-browse" aria-label="Просмотр украшений" data-product-browse>
+<a class="product-return text-link" href="{% url 'catalog' %}" data-product-return>{% include 'shop/icon.html' with icon='back' %}<span>К каталогу</span></a>
+<div class="product-neighbors"><a class="icon-button" data-product-step="-1" aria-label="Предыдущее украшение" title="Предыдущее украшение" {% if previous_product %}href="{{ previous_product.get_absolute_url }}"{% else %}aria-disabled="true" tabindex="-1"{% endif %}>{% include 'shop/icon.html' with icon='back' %}</a><span class="product-position" data-product-position aria-live="polite">{{ product_position }} из {{ product_total }}</span><a class="icon-button" data-product-step="1" aria-label="Следующее украшение" title="Следующее украшение" {% if next_product %}href="{{ next_product.get_absolute_url }}"{% else %}aria-disabled="true" tabindex="-1"{% endif %}>{% include 'shop/icon.html' with icon='forward' %}</a></div>
+</nav>

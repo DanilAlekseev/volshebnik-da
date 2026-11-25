@@ -1,0 +1,810 @@
+{
+  "source": "mail-media-2026-11-19",
+  "products": [
+    {
+      "uid": "108604714442",
+      "images": [
+        {
+          "path": "3092413b3024f62a1c8300edc7fb6d29727245c0920e9382b27e0c4751e90e81.webp",
+          "sha256": "d8b950014b88ac572aa7ab832a98068bdf7f55f549c0b86b8bd9c65e316ab8f9",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "keep_existing_source": true
+        },
+        {
+          "path": "e48545bff462c11740d043324e5b71719ab6e0ef24adc79ce1c4ae3b601abd27.webp",
+          "sha256": "e48545bff462c11740d043324e5b71719ab6e0ef24adc79ce1c4ae3b601abd27",
+          "width": 1800,
+          "height": 2400,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=ba2ac33a6bc16843bbda9c6b2ba41ceb65ec2eda30ef0375a844f594c06d2a43",
+          "source_file": "К155ББ14/К155ББ14/14.JPG",
+          "source_size": [
+            4160,
+            5547
+          ],
+          "source_sha256": "ba2ac33a6bc16843bbda9c6b2ba41ceb65ec2eda30ef0375a844f594c06d2a43"
+        }
+      ],
+      "rationale": "Same five-stone design; keep existing large studio photo, exclude the 256px files."
+    },
+    {
+      "uid": "285791791922",
+      "images": [
+        {
+          "path": "da9e96787223a3cf69cfb601dc9d8e950c53e1ec658159e660e9edd0fe06ef02.webp",
+          "sha256": "da9e96787223a3cf69cfb601dc9d8e950c53e1ec658159e660e9edd0fe06ef02",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=cdb4bdd49411b71cb1dcbfc195668683394044ffc56eb84535946e654e528d34",
+          "source_file": "К151ББ112/К151ББ112/К151ББ112.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "cdb4bdd49411b71cb1dcbfc195668683394044ffc56eb84535946e654e528d34"
+        },
+        {
+          "path": "172fdaf0fabe29572b0f29cd8398e12679b445ad95bbcb27af6d4238fecc2ad0.webp",
+          "sha256": "172fdaf0fabe29572b0f29cd8398e12679b445ad95bbcb27af6d4238fecc2ad0",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=cd4d3300d2e9645719fa26246c4b00965f853dd90c543827edef93e6e91a4bbd",
+          "source_file": "К151ББ112/К151ББ112/К151ББ112_onmodel.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "cd4d3300d2e9645719fa26246c4b00965f853dd90c543827edef93e6e91a4bbd"
+        }
+      ],
+      "rationale": "Existing cover and supplied studio image are a close pixel match; use the 112 execution, not 111."
+    },
+    {
+      "uid": "373431414553",
+      "images": [
+        {
+          "path": "990037dd3455c23c94efc7551eefc6d7a0c89265967b9c2080074cc86ab3a91e.webp",
+          "sha256": "990037dd3455c23c94efc7551eefc6d7a0c89265967b9c2080074cc86ab3a91e",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=41196cf72ec712765caeec792f4b6c9edc5b4c05b826b47372837b116887d7ed",
+          "source_file": "К151БИБ1805/К151БИБ1805/К151БИБ1805.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "41196cf72ec712765caeec792f4b6c9edc5b4c05b826b47372837b116887d7ed"
+        },
+        {
+          "path": "e49d70a57ff6eb2a89b895fd426f0483000310cf1ed9b33166f8cd8a08d1d6e3.webp",
+          "sha256": "e49d70a57ff6eb2a89b895fd426f0483000310cf1ed9b33166f8cd8a08d1d6e3",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=499a7a65b056426efa06e3f36ac746a5e99cb43c296478eff57c9306ba923f19",
+          "source_file": "К151БИБ1805/К151БИБ1805/К151БИБ1805_onmodel.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "499a7a65b056426efa06e3f36ac746a5e99cb43c296478eff57c9306ba923f19"
+        }
+      ],
+      "rationale": "Existing cover matches; source article differs from PDF, business SKU remains unchanged."
+    },
+    {
+      "uid": "336864122612",
+      "images": [
+        {
+          "path": "5b9c5207108cb583dff54e60a7fc2b8558b9a1390c649fb4058f2605291f42c4.webp",
+          "sha256": "5b9c5207108cb583dff54e60a7fc2b8558b9a1390c649fb4058f2605291f42c4",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=69837199f36f6d56411928431863972ca0e3845aac3346ba8857fc0e04f64a0a",
+          "source_file": "К153БСР21/К153БСР21/3.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "69837199f36f6d56411928431863972ca0e3845aac3346ba8857fc0e04f64a0a"
+        }
+      ],
+      "rationale": "Same pink-heart studio design; no colour substitutions."
+    },
+    {
+      "uid": "769004035942",
+      "images": [
+        {
+          "path": "0b8b9512b1f1fd0dbe4676678b3c274af2e8272354b9db96a76069a46aa90231.webp",
+          "sha256": "0b8b9512b1f1fd0dbe4676678b3c274af2e8272354b9db96a76069a46aa90231",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=e8c34ed48cbe5db1e326e4dac48afba6753bd55409991a69bef2fff71d722d44",
+          "source_file": "К1516ББг22/К1516ББг22/2.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "e8c34ed48cbe5db1e326e4dac48afba6753bd55409991a69bef2fff71d722d44"
+        }
+      ],
+      "rationale": "Same five-step-cut band, matching studio image."
+    },
+    {
+      "uid": "945747414892",
+      "images": [
+        {
+          "path": "ffb2985faa8fdc74d9533ba7e35ba96f7cb345916c2be04f2b1f080e95333417.webp",
+          "sha256": "ffb2985faa8fdc74d9533ba7e35ba96f7cb345916c2be04f2b1f080e95333417",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=10a8aa80158b8b6f8adced89baa26dde07e4604df2eb344d9259355cbd045093",
+          "source_file": "К151БПБ171/К151БПБ171/2025-05-16 15-06-02 К151БПБ171.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "10a8aa80158b8b6f8adced89baa26dde07e4604df2eb344d9259355cbd045093"
+        }
+      ],
+      "rationale": "Exact supplied princess model."
+    },
+    {
+      "uid": "970486417692",
+      "images": [
+        {
+          "path": "4afa1a0e474312b6b8156b04e370242d88e4bc6e99393cad8abe2c4a1670d65e.webp",
+          "sha256": "4afa1a0e474312b6b8156b04e370242d88e4bc6e99393cad8abe2c4a1670d65e",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=757c2e2fea6d88a4dbca5418d160e5258acee1a3835736c845c1bc4b996fb024",
+          "source_file": "К151ИБ25 Изумрудная симфония/К151БИ25/К151БИ25.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "757c2e2fea6d88a4dbca5418d160e5258acee1a3835736c845c1bc4b996fb024"
+        },
+        {
+          "path": "97cf480c2c733c715a6e96a930851980cf6be6bf51c4e508ecae6dc1e437cbcc.webp",
+          "sha256": "97cf480c2c733c715a6e96a930851980cf6be6bf51c4e508ecae6dc1e437cbcc",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=bd3c3ad9abe46c77b28ea4cd48dd15664cef782d68008b216133e83d7f966fed",
+          "source_file": "К151ИБ25 Изумрудная симфония/К151БИ25/К151БИ25_onmodel.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "bd3c3ad9abe46c77b28ea4cd48dd15664cef782d68008b216133e83d7f966fed"
+        },
+        {
+          "path": "395926fc118859c9de6b2a178c477c4d6f87b581a3aae2ca8b55bc32e5e7db8f.webp",
+          "sha256": "395926fc118859c9de6b2a178c477c4d6f87b581a3aae2ca8b55bc32e5e7db8f",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример в комплекте",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=a9db47f2536a7a05d0577e6bd7cd4323f1153751bdb354da9596f4e5cbff59c5",
+          "source_file": "К151ИБ25 Изумрудная симфония/К151БИ25/К151БИ25_С151ИБ25_02_onmodel.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "a9db47f2536a7a05d0577e6bd7cd4323f1153751bdb354da9596f4e5cbff59c5"
+        }
+      ],
+      "rationale": "Exact existing emerald-ring image and the same design in a set."
+    },
+    {
+      "uid": "412114513932",
+      "images": [
+        {
+          "path": "a6906beb1b9c8f3879400966faacd39780e4af6bd58669b32ad3a3df8313ae67.webp",
+          "sha256": "a6906beb1b9c8f3879400966faacd39780e4af6bd58669b32ad3a3df8313ae67",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=75be522fe93a04ebba23c1f6da0779abc84ba4155b5b3210e993e3a243b66fe8",
+          "source_file": "Кл151ББ121/Кл151ББ121/Кл151ББ121.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "75be522fe93a04ebba23c1f6da0779abc84ba4155b5b3210e993e3a243b66fe8"
+        },
+        {
+          "path": "da270089920fa48acac9ee0e5c6f295a3cffab96e13d85ab88103be6c80e4a5a.webp",
+          "sha256": "da270089920fa48acac9ee0e5c6f295a3cffab96e13d85ab88103be6c80e4a5a",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=0ebe441968aef0912084b719b8ad52951703637a5044199222d3df4c35b8f627",
+          "source_file": "Кл151ББ121/Кл151ББ121/12.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "0ebe441968aef0912084b719b8ad52951703637a5044199222d3df4c35b8f627"
+        }
+      ],
+      "rationale": "Exact existing necklace studio image; lifestyle photo is an example, not a size specification."
+    },
+    {
+      "uid": "135239968252",
+      "images": [
+        {
+          "path": "8c8dc24dacd7dc763ebcefa67e685d8a2e5bea258f64db8d1e14f6216a84cb73.webp",
+          "sha256": "8c8dc24dacd7dc763ebcefa67e685d8a2e5bea258f64db8d1e14f6216a84cb73",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=1c74a758155f8a9e10b71e5d78b9384dfdb0f272df890d8cf2b948f65374d099",
+          "source_file": "Б00275-60-бр/Б00275-60-бр/00275-60-брил.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "1c74a758155f8a9e10b71e5d78b9384dfdb0f272df890d8cf2b948f65374d099"
+        },
+        {
+          "path": "16c667070c41a7e067a10a8eca0185f20ea03a9f18899d0b2eafc8948258d6a4.webp",
+          "sha256": "16c667070c41a7e067a10a8eca0185f20ea03a9f18899d0b2eafc8948258d6a4",
+          "width": 1800,
+          "height": 2400,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=819a40873ff2d7e556043f58efbda37ca1e0bee08f789da3f70b0b44bb097f50",
+          "source_file": "Б00275-60-бр/Б00275-60-бр/1 95.jpg",
+          "source_size": [
+            4160,
+            5547
+          ],
+          "source_sha256": "819a40873ff2d7e556043f58efbda37ca1e0bee08f789da3f70b0b44bb097f50"
+        }
+      ],
+      "rationale": "Exact existing bracelet image; do not apply TIFFs marked with another stone diameter."
+    },
+    {
+      "uid": "960756491822",
+      "images": [
+        {
+          "path": "c8da6c79ba7fc4cfc7c5450147a8babeba75f04aaf3c07a80a3c89dda6c210cb.webp",
+          "sha256": "c8da6c79ba7fc4cfc7c5450147a8babeba75f04aaf3c07a80a3c89dda6c210cb",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=31d9518df181cb54066cfcbc4d35d72b461c91fcb1512bf84edcf51dd6b87488",
+          "source_file": "С151БПБ171/С151БПБ171/С151БПБ171.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "31d9518df181cb54066cfcbc4d35d72b461c91fcb1512bf84edcf51dd6b87488"
+        },
+        {
+          "path": "ecd57887d4815dbdf6578cc9f7d3ee320c18b0aa92fa9fd420093c758af2bf20.webp",
+          "sha256": "ecd57887d4815dbdf6578cc9f7d3ee320c18b0aa92fa9fd420093c758af2bf20",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=d31390874ab96a70432dbce3922ce0c15a0c1f4a36cbb2368a217d7fbff4d934",
+          "source_file": "С151БПБ171/С151БПБ171/С151БПБ171_onmodel.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "d31390874ab96a70432dbce3922ce0c15a0c1f4a36cbb2368a217d7fbff4d934"
+        }
+      ],
+      "rationale": "Exact existing princess stud image."
+    },
+    {
+      "uid": "473649449412",
+      "images": [
+        {
+          "path": "e4056b704af661f5118aa69318c6a79137e8766b8988208783951427ecda0ad1.webp",
+          "sha256": "e4056b704af661f5118aa69318c6a79137e8766b8988208783951427ecda0ad1",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=2951a6db24b00b0ea5bf85f18edc04b51c333ccb6bd7a774790d281ee3762761",
+          "source_file": "С151ББ1205/С151ББ1205/С151ББ1205 (2).jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "2951a6db24b00b0ea5bf85f18edc04b51c333ccb6bd7a774790d281ee3762761"
+        }
+      ],
+      "rationale": "Exact existing studio photo; omit the 256px on-model preview."
+    },
+    {
+      "uid": "307888467832",
+      "images": [
+        {
+          "path": "e8cdfb340e8f43a8616d99deb68dd46190419289c11594ca132dfbf8da01abbb.webp",
+          "sha256": "756f1b0d2186a8bc6415d8ef11e7b0031c64ba77927377914267b8584dbcd3fd",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "keep_existing_source": true
+        },
+        {
+          "path": "a559af50308246afd55183cb3168562cffbf02138a06ea1f2d53b79ca249cb48.webp",
+          "sha256": "a559af50308246afd55183cb3168562cffbf02138a06ea1f2d53b79ca249cb48",
+          "width": 900,
+          "height": 1200,
+          "caption": "Обратная сторона модели",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=07bda96b0ec8361677a0e8db907386f217ea431ed7a1be35101ee378565081b3",
+          "source_file": "С151ББ11/С151ББ11/9.jpg",
+          "source_size": [
+            900,
+            1200
+          ],
+          "source_sha256": "07bda96b0ec8361677a0e8db907386f217ea431ed7a1be35101ee378565081b3"
+        },
+        {
+          "path": "d754e918983cc84f93c88392985ccd2fd721c1cdb9ef808df6328d8da553c36b.webp",
+          "sha256": "d754e918983cc84f93c88392985ccd2fd721c1cdb9ef808df6328d8da553c36b",
+          "width": 1800,
+          "height": 2400,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=62740b52c1ba5fdbb37ae29d64f8fd0f8fba4b1ea7f1cf5af5a01d3348c0187e",
+          "source_file": "С151ББ11/С151ББ11/2.JPG",
+          "source_size": [
+            4160,
+            5547
+          ],
+          "source_sha256": "62740b52c1ba5fdbb37ae29d64f8fd0f8fba4b1ea7f1cf5af5a01d3348c0187e"
+        }
+      ],
+      "rationale": "Halo stud design from the same 11 family; preserve existing product parameters and primary photo."
+    },
+    {
+      "uid": "424433553012",
+      "images": [
+        {
+          "path": "254272c671c45ec879f986f5d03aa7a5ff023a82a134b21c8211e259c5d0a57a.webp",
+          "sha256": "b01819a8ec0dac9b879979f02fe5250c54e7ff555282a9fa0d05785f89a13cae",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "keep_existing_source": true
+        },
+        {
+          "path": "e4b78c16eed9ba9f45e972882567c46771ad9021d8fdbc84eee16a74ffa62ca8.webp",
+          "sha256": "e4b78c16eed9ba9f45e972882567c46771ad9021d8fdbc84eee16a74ffa62ca8",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=d376a29e78570043b223295b92cd23adbccdb0f684b6aebeede6a765daaef902",
+          "source_file": "С151БКЖ191/С151БКЖ191/С151БКЖ191_01_onmodel (1).jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "d376a29e78570043b223295b92cd23adbccdb0f684b6aebeede6a765daaef902"
+        }
+      ],
+      "rationale": "Halo execution only. Exclude 02 images without the surrounding halo."
+    },
+    {
+      "uid": "769940475922",
+      "images": [
+        {
+          "path": "a17f86ea604f0f5eaf280e8eaa0b1659091d861bd0e9fed7e449fdcbe14edac5.webp",
+          "sha256": "a17f86ea604f0f5eaf280e8eaa0b1659091d861bd0e9fed7e449fdcbe14edac5",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=16f5246f39afba4f68c68c6159e323fcbc3dc4f58109f6dbbdef355affda4a2a",
+          "source_file": "С151ББ141/С151ББ141/1.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "16f5246f39afba4f68c68c6159e323fcbc3dc4f58109f6dbbdef355affda4a2a"
+        },
+        {
+          "path": "e30ed4aaef6dbe9c7ebe346edc6f61b388421c5449a140388537b2abdeb4b93f.webp",
+          "sha256": "e30ed4aaef6dbe9c7ebe346edc6f61b388421c5449a140388537b2abdeb4b93f",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=5cd9f5161e094545c4f875315cfcf83f7c7ea2c6de7e58caa14a0185938247e8",
+          "source_file": "С151ББ141/С151ББ141/2.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "5cd9f5161e094545c4f875315cfcf83f7c7ea2c6de7e58caa14a0185938247e8"
+        }
+      ],
+      "rationale": "Exact existing flower-shaped stud studio image."
+    },
+    {
+      "uid": "146499419572",
+      "images": [
+        {
+          "path": "c89a58ecc986ff51897f9ae0358141f616dfc340735d9ed22dd6f9cb1f5c09c2.webp",
+          "sha256": "c89a58ecc986ff51897f9ae0358141f616dfc340735d9ed22dd6f9cb1f5c09c2",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=e490e55f80b226b3281cdaf2b5f9276b3fe7141d7ef61449880563ce221df695",
+          "source_file": "С151ИБ25 Изумрудня симфония/С151БИ25/С151ИБ25.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "e490e55f80b226b3281cdaf2b5f9276b3fe7141d7ef61449880563ce221df695"
+        },
+        {
+          "path": "a4ec70b6f3f4788421250f45e80de0f10696b383e64a009ba85043ef0321e328.webp",
+          "sha256": "a4ec70b6f3f4788421250f45e80de0f10696b383e64a009ba85043ef0321e328",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=b9b15ddef9158a452496d26a4f9dd78bab1abe4a9d44e6235985d264753aa2c0",
+          "source_file": "С151ИБ25 Изумрудня симфония/С151БИ25/С151ИБ25_onmodel.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "b9b15ddef9158a452496d26a4f9dd78bab1abe4a9d44e6235985d264753aa2c0"
+        }
+      ],
+      "rationale": "Exact existing emerald earrings; avoid using ring studio photos as earrings."
+    },
+    {
+      "uid": "moroz-bd1d2747a80fd1a35af2",
+      "images": [
+        {
+          "path": "e6310f4cd3569b42df7424dd055e85efbf9dc037f87ea81d5a07366de9a84a3c.webp",
+          "sha256": "e6310f4cd3569b42df7424dd055e85efbf9dc037f87ea81d5a07366de9a84a3c",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=3f865e10b830f1bf635388ccf05b5173eed15e853c72a51665874dc9ee123b57",
+          "source_file": "С152БКТЖ24/С152БКТЖ24/С152БКЖ24.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "3f865e10b830f1bf635388ccf05b5173eed15e853c72a51665874dc9ee123b57"
+        },
+        {
+          "path": "6a14c1eb75ed0aaeb9a77222ae302e4b03d2d1ec2874a9d05ac81d88915488ce.webp",
+          "sha256": "6a14c1eb75ed0aaeb9a77222ae302e4b03d2d1ec2874a9d05ac81d88915488ce",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=87f661282d661b933a9646759cd7d7e7f6392d48ba339d28a9e256548eedbd7f",
+          "source_file": "С152БКТЖ24/С152БКТЖ24/С152БКЖ24_onmodel.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "87f661282d661b933a9646759cd7d7e7f6392d48ba339d28a9e256548eedbd7f"
+        },
+        {
+          "path": "fa7c3746585df42c6073b746bd3afe923b56155cdff4860a1e28d23db60415a2.webp",
+          "sha256": "fa7c3746585df42c6073b746bd3afe923b56155cdff4860a1e28d23db60415a2",
+          "width": 1800,
+          "height": 2400,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=ff6d03776dc78f8b979b72d7b94dddd9bfb3906983ab9fdf2606f02753f1fe0e",
+          "source_file": "С152БКТЖ24/С152БКТЖ24/С152БКЖ24_banner.jpg",
+          "source_size": [
+            4468,
+            5958
+          ],
+          "source_sha256": "ff6d03776dc78f8b979b72d7b94dddd9bfb3906983ab9fdf2606f02753f1fe0e"
+        }
+      ],
+      "rationale": "PDF studio matches; folder has an extra letter, individual filenames match the article."
+    },
+    {
+      "uid": "moroz-2bae5b1168f151802775",
+      "images": [
+        {
+          "path": "ae806e834f00401f8d66ea33d27491eb1133b6442efe843cb5c248da387b4203.webp",
+          "sha256": "ae806e834f00401f8d66ea33d27491eb1133b6442efe843cb5c248da387b4203",
+          "width": 900,
+          "height": 1200,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=66f290f8de52443a0cf50087d3ce02241e0fb861bcb71115e03845dc70067bf2",
+          "source_file": "С151БКБ201/С151БКБ201/1.png",
+          "source_size": [
+            900,
+            1200
+          ],
+          "source_sha256": "66f290f8de52443a0cf50087d3ce02241e0fb861bcb71115e03845dc70067bf2"
+        },
+        {
+          "path": "d832478bcc645b76a2ad66a91921ce81279c426a062b90e2c8da2745ba0f0d65.webp",
+          "sha256": "d832478bcc645b76a2ad66a91921ce81279c426a062b90e2c8da2745ba0f0d65",
+          "width": 756,
+          "height": 636,
+          "caption": "Другой ракурс",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=86d924ad628f7073d2c1bfb6e7db07bd36193b86bd889003776bd39c5adb759a",
+          "source_file": "С151БКБ201/С151БКБ201/2.png",
+          "source_size": [
+            756,
+            636
+          ],
+          "source_sha256": "86d924ad628f7073d2c1bfb6e7db07bd36193b86bd889003776bd39c5adb759a"
+        }
+      ],
+      "rationale": "Exact article and the same square halo earrings."
+    },
+    {
+      "uid": "moroz-f822521acf3ef7bbacce",
+      "images": [
+        {
+          "path": "77a863c88df19c74abfab63def59c1ac809649d4b5a7d788a73cafc222dcd6b2.webp",
+          "sha256": "77a863c88df19c74abfab63def59c1ac809649d4b5a7d788a73cafc222dcd6b2",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=2f9f1e21e295d13e8704191fe971ba0c04b200ce55abb95b8f41b3188d4d82a2",
+          "source_file": "К153БКЖС25/К153БКЖС25/К153БКЖС25.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "2f9f1e21e295d13e8704191fe971ba0c04b200ce55abb95b8f41b3188d4d82a2"
+        }
+      ],
+      "rationale": "PDF cover close pixel match; source contains an extra letter, source SKU not rewritten."
+    },
+    {
+      "uid": "moroz-381125cffda111bd8c34",
+      "images": [
+        {
+          "path": "8bfbc09850b4f2ae24dc30a77ec11fde7b90b56a2c2607a9ab45390e205a0a07.webp",
+          "sha256": "8bfbc09850b4f2ae24dc30a77ec11fde7b90b56a2c2607a9ab45390e205a0a07",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=a6c2ff6c25cb0790033e0c0a958173c285d5f3970d3df0053afb7f235b268708",
+          "source_file": "К153БКЖ24/К153БКЖ24/К153БКЖ24.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "a6c2ff6c25cb0790033e0c0a958173c285d5f3970d3df0053afb7f235b268708"
+        },
+        {
+          "path": "b4d943235192416f5bbe28913e47a9d218af27dfd49f63120911a1118ccdaec9.webp",
+          "sha256": "b4d943235192416f5bbe28913e47a9d218af27dfd49f63120911a1118ccdaec9",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=cf491b9ea8a2918b09db4a19f52bbe439bfcdb586e744873b76a45574e9c7af7",
+          "source_file": "К153БКЖ24/К153БКЖ24/К153БКЖ24 onmodel.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "cf491b9ea8a2918b09db4a19f52bbe439bfcdb586e744873b76a45574e9c7af7"
+        }
+      ],
+      "rationale": "Exact article; do not apply to similar article 23."
+    },
+    {
+      "uid": "moroz-497e5a1342fca06f0a11",
+      "images": [
+        {
+          "path": "f1a18987501de57c341bad3b29ef2cba379cf872c860ea53c4ce8b53dcd2e664.webp",
+          "sha256": "f1a18987501de57c341bad3b29ef2cba379cf872c860ea53c4ce8b53dcd2e664",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=1e74c2934b6a631f2e1c04fdb59f4f89bc7c0c4f9e5164b36102683d6c7224b1",
+          "source_file": "К153БКБ23/К153БКБ23/К153БКБ23.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "1e74c2934b6a631f2e1c04fdb59f4f89bc7c0c4f9e5164b36102683d6c7224b1"
+        },
+        {
+          "path": "bb4ed4a4a1c69ed88dedfa9c66afecfa5490e551e279475f73bae08ca60fc6df.webp",
+          "sha256": "bb4ed4a4a1c69ed88dedfa9c66afecfa5490e551e279475f73bae08ca60fc6df",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=3f9863807fc46650fc663273478547f28a9ff44d7f494291511031d00dc609f0",
+          "source_file": "К153БКБ23/К153БКБ23/К153БКБ23_onmodel.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "3f9863807fc46650fc663273478547f28a9ff44d7f494291511031d00dc609f0"
+        }
+      ],
+      "rationale": "Exact white-cushion article and visually matching side stones."
+    },
+    {
+      "uid": "moroz-89036271fb02a3d02376",
+      "images": [
+        {
+          "path": "4b41328672e181136163baa7660b444a322d39869153d4842d1c14a6c0443764.webp",
+          "sha256": "4b41328672e181136163baa7660b444a322d39869153d4842d1c14a6c0443764",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=5e28e786c01635d4748628cced8f5920cd701a327d96569ecd422def03975fef",
+          "source_file": "К151БКР26/К151БКР26/2025-05-16 09-30-36 К151БКР26.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "5e28e786c01635d4748628cced8f5920cd701a327d96569ecd422def03975fef"
+        }
+      ],
+      "rationale": "Exact pink cushion article and studio design."
+    },
+    {
+      "uid": "moroz-2b92e072cc6309c4a6c1",
+      "images": [
+        {
+          "path": "7925e5a5723d122ab1597bb3522e425650d7ae29a0116ec38b28269dd54e137c.webp",
+          "sha256": "7925e5a5723d122ab1597bb3522e425650d7ae29a0116ec38b28269dd54e137c",
+          "width": 900,
+          "height": 1200,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=e81d447bfa9ef6bae3fbd8cb0fbff5efd408a3ec437d796953cfe96bf9f4e397",
+          "source_file": "П1511ББ14/П1511ББ14/П1511ББ14.jpg",
+          "source_size": [
+            900,
+            1200
+          ],
+          "source_sha256": "e81d447bfa9ef6bae3fbd8cb0fbff5efd408a3ec437d796953cfe96bf9f4e397"
+        },
+        {
+          "path": "9b35ff8f7bb1b3a2320e9c651b5232a1091c70b181e623b0fa36d6aa2003e0f1.webp",
+          "sha256": "9b35ff8f7bb1b3a2320e9c651b5232a1091c70b181e623b0fa36d6aa2003e0f1",
+          "width": 900,
+          "height": 1200,
+          "caption": "Обратная сторона модели",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=d886d366c76c25920f2ce97a248bb36a29dbff01c69f07eb0a920754e06b22cd",
+          "source_file": "П1511ББ14/П1511ББ14/П1511ББ14+.jpg",
+          "source_size": [
+            900,
+            1200
+          ],
+          "source_sha256": "d886d366c76c25920f2ce97a248bb36a29dbff01c69f07eb0a920754e06b22cd"
+        },
+        {
+          "path": "16ca7b5192db1a7730b8d46f6f578f26c93bff96ba982bfb33ed511c1ae26e56.webp",
+          "sha256": "16ca7b5192db1a7730b8d46f6f578f26c93bff96ba982bfb33ed511c1ae26e56",
+          "width": 1800,
+          "height": 2400,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=aab6f0aba1762bb3d6a4c41a1dc0225ddf221d82aed0cd98a0e467847bb22d68",
+          "source_file": "П1511ББ14/П1511ББ14/1 74.jpg",
+          "source_size": [
+            4160,
+            5547
+          ],
+          "source_sha256": "aab6f0aba1762bb3d6a4c41a1dc0225ddf221d82aed0cd98a0e467847bb22d68"
+        }
+      ],
+      "rationale": "Exact cross design. Variants remain wishes, not independently selectable combinations."
+    },
+    {
+      "uid": "moroz-6315bb23e1a84e1a7396",
+      "images": [
+        {
+          "path": "8f3d6322d9098a50e1954ae41b7c5823053fae34b8cc471b0b7e703b81f7cce0.webp",
+          "sha256": "8f3d6322d9098a50e1954ae41b7c5823053fae34b8cc471b0b7e703b81f7cce0",
+          "width": 1500,
+          "height": 2000,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=06b15027b9cdb593475820592003c50f83cf9c363c82e88df6016b18526e099c",
+          "source_file": "Б17Б32/Б17Б32/5.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "06b15027b9cdb593475820592003c50f83cf9c363c82e88df6016b18526e099c"
+        },
+        {
+          "path": "e89a4a40af9cfd229a06ea4fe2ebb5943b2be62658c3d0e2eb1a710af0e46f19.webp",
+          "sha256": "e89a4a40af9cfd229a06ea4fe2ebb5943b2be62658c3d0e2eb1a710af0e46f19",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Другой ракурс",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=cd8a95f2f54c3b24ee78b83de0c1824a6b9990abcb6e41b77852d91356e0e76c",
+          "source_file": "Б17Б32/Б17Б32/4.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "cd8a95f2f54c3b24ee78b83de0c1824a6b9990abcb6e41b77852d91356e0e76c"
+        },
+        {
+          "path": "5d095ac64945a010d68af805733b3dc054a35b752cdc3c994bfe6a61784fcf06.webp",
+          "sha256": "5d095ac64945a010d68af805733b3dc054a35b752cdc3c994bfe6a61784fcf06",
+          "width": 1500,
+          "height": 2000,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=c8fcda9f2f45ee21b22b8aa1f0f2087c1455a4c4073e7915f25a72bf4ad960fc",
+          "source_file": "Б17Б32/Б17Б32/7.jpg",
+          "source_size": [
+            1500,
+            2000
+          ],
+          "source_sha256": "c8fcda9f2f45ee21b22b8aa1f0f2087c1455a4c4073e7915f25a72bf4ad960fc"
+        }
+      ],
+      "rationale": "Exact bracelet article and design."
+    },
+    {
+      "uid": "moroz-dd80e988f76e8cc99c1f",
+      "images": [
+        {
+          "path": "43ec68f926ed409b659a8d08139ad36c90ac1cea38da10848157256d5a5d40b1.webp",
+          "sha256": "43ec68f926ed409b659a8d08139ad36c90ac1cea38da10848157256d5a5d40b1",
+          "width": 2399,
+          "height": 2400,
+          "caption": "",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=a2956e6a2e5a2602fd56cc23550b91a3df8c856dee9ca3acea83aad4d9741220",
+          "source_file": "Б02000-60-бр/Б02000-60-бр/Б02000-60.tif",
+          "source_size": [
+            3073,
+            3074
+          ],
+          "source_sha256": "a2956e6a2e5a2602fd56cc23550b91a3df8c856dee9ca3acea83aad4d9741220"
+        },
+        {
+          "path": "38f42671cfd7230f63dc3de661d2eee22ff2e7f23e07ce6ca24594ce30a6d4e7.webp",
+          "sha256": "38f42671cfd7230f63dc3de661d2eee22ff2e7f23e07ce6ca24594ce30a6d4e7",
+          "width": 2400,
+          "height": 2400,
+          "caption": "Другой ракурс",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=008ce7c496bbf58bc7a8e987c3c6f5e9dced0a0451a28523cfa169179968d66d",
+          "source_file": "Б02000-60-бр/Б02000-60-бр/02000-60-бр.tif",
+          "source_size": [
+            3999,
+            3999
+          ],
+          "source_sha256": "008ce7c496bbf58bc7a8e987c3c6f5e9dced0a0451a28523cfa169179968d66d"
+        },
+        {
+          "path": "f35f2f12e22556dba625b7d41f5ca687030d7af95e7c78dafc3ec035767248e4.webp",
+          "sha256": "f35f2f12e22556dba625b7d41f5ca687030d7af95e7c78dafc3ec035767248e4",
+          "width": 1800,
+          "height": 2400,
+          "caption": "Пример на человеке",
+          "original_url": "https://cloud.mail.ru/stock/ocX51FKDB96kJn1Cow3YizMb#asset=f1db22dcf3c4607088084ce6544a58750d477b31b761862dbbfbd1e712bc6192",
+          "source_file": "Б02000-60-бр/Б02000-60-бр/1 103.jpg",
+          "source_size": [
+            4160,
+            5547
+          ],
+          "source_sha256": "f1db22dcf3c4607088084ce6544a58750d477b31b761862dbbfbd1e712bc6192"
+        }
+      ],
+      "rationale": "PDF cover matches the supplied circular TIFF; retain PDF article without inventing alias."
+    }
+  ],
+  "unmatched_archives": [
+    "К1164",
+    "К1165",
+    "К151ББ111",
+    "С151ББ10"
+  ],
+  "excluded": "Videos, LNK, 256px photos, incompatible halo-free execution, unidentified variants."
+}

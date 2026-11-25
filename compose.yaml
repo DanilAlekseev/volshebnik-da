@@ -1,0 +1,19 @@
+name: davolshebnik-local
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${PGDATABASE:-volshebnik_dev}
+      POSTGRES_USER: ${PGUSER:-volshebnik_dev}
+      POSTGRES_PASSWORD: ${PGPASSWORD:-local-development-only}
+    ports:
+      - "127.0.0.1:${PGPORT:-54329}:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  db-data:

@@ -1,0 +1,15 @@
+[Unit]
+Description=DaVolshebnik reverse transport to public edge
+Wants=network-online.target
+After=network-online.target volshebnik-web.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/ssh -N -T -i /home/danil/volshebnik_da/.runtime/edge-tunnel-key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o ExitOnForwardFailure=yes -o ConnectTimeout=15 -o ConnectionAttempts=1 -o ServerAliveInterval=20 -o ServerAliveCountMax=3 -o "ProxyCommand=/usr/bin/nc -x 127.0.0.1:10811 %%h %%p" -R 127.0.0.1:18163:127.0.0.1:18161 root@185.221.22.153
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,319 @@
+{
+  "changes": [
+    {
+      "image_id": 133,
+      "uid": "moroz-bd1d2747a80fd1a35af2",
+      "index": 0,
+      "expected_path": "6a14c1eb75ed0aaeb9a77222ae302e4b03d2d1ec2874a9d05ac81d88915488ce.webp",
+      "after": {
+        "path": "311e2a75922795c3da8668c82def4843e55b8519b017a0c7bfc4c44fbe7bfce6.webp",
+        "sha256": "311e2a75922795c3da8668c82def4843e55b8519b017a0c7bfc4c44fbe7bfce6",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/311e2a75922795c3da8668c82def4843e55b8519b017a0c7bfc4c44fbe7bfce6.webp#styled-from=6a14c1eb75ed0aaeb9a77222ae302e4b03d2d1ec2874a9d05ac81d88915488ce"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 134,
+      "uid": "moroz-bd1d2747a80fd1a35af2",
+      "index": 1,
+      "expected_path": "fa7c3746585df42c6073b746bd3afe923b56155cdff4860a1e28d23db60415a2.webp",
+      "after": {
+        "path": "82974052ba5edf884a0a425ddda8d01cea7396a50bbec07631a64b17e45c163c.webp",
+        "sha256": "82974052ba5edf884a0a425ddda8d01cea7396a50bbec07631a64b17e45c163c",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/82974052ba5edf884a0a425ddda8d01cea7396a50bbec07631a64b17e45c163c.webp#styled-from=fa7c3746585df42c6073b746bd3afe923b56155cdff4860a1e28d23db60415a2"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 136,
+      "uid": "moroz-381125cffda111bd8c34",
+      "index": 3,
+      "expected_path": "b4d943235192416f5bbe28913e47a9d218af27dfd49f63120911a1118ccdaec9.webp",
+      "after": {
+        "path": "99eee2b83147dd26305dd98fc3a2159c062046e63ddfde04d70403cbcd8c2e92.webp",
+        "sha256": "99eee2b83147dd26305dd98fc3a2159c062046e63ddfde04d70403cbcd8c2e92",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/99eee2b83147dd26305dd98fc3a2159c062046e63ddfde04d70403cbcd8c2e92.webp#styled-from=b4d943235192416f5bbe28913e47a9d218af27dfd49f63120911a1118ccdaec9"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 137,
+      "uid": "moroz-497e5a1342fca06f0a11",
+      "index": 4,
+      "expected_path": "bb4ed4a4a1c69ed88dedfa9c66afecfa5490e551e279475f73bae08ca60fc6df.webp",
+      "after": {
+        "path": "57822eb3fd37062bb2956ae128fbcc4b93503b344471ed1503400c649869698d.webp",
+        "sha256": "57822eb3fd37062bb2956ae128fbcc4b93503b344471ed1503400c649869698d",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/57822eb3fd37062bb2956ae128fbcc4b93503b344471ed1503400c649869698d.webp#styled-from=bb4ed4a4a1c69ed88dedfa9c66afecfa5490e551e279475f73bae08ca60fc6df"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 139,
+      "uid": "moroz-2b92e072cc6309c4a6c1",
+      "index": 6,
+      "expected_path": "16ca7b5192db1a7730b8d46f6f578f26c93bff96ba982bfb33ed511c1ae26e56.webp",
+      "after": {
+        "path": "af7b4be1b1731499025b400797a014e9de295bad29693361871e9a388e1ae29b.webp",
+        "sha256": "af7b4be1b1731499025b400797a014e9de295bad29693361871e9a388e1ae29b",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/af7b4be1b1731499025b400797a014e9de295bad29693361871e9a388e1ae29b.webp#styled-from=16ca7b5192db1a7730b8d46f6f578f26c93bff96ba982bfb33ed511c1ae26e56"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 141,
+      "uid": "moroz-6315bb23e1a84e1a7396",
+      "index": 8,
+      "expected_path": "5d095ac64945a010d68af805733b3dc054a35b752cdc3c994bfe6a61784fcf06.webp",
+      "after": {
+        "path": "ea69047171010a86d6d8b7d4e4ad4ce9985340e861f82abcfb121ba5dd8441fa.webp",
+        "sha256": "ea69047171010a86d6d8b7d4e4ad4ce9985340e861f82abcfb121ba5dd8441fa",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/ea69047171010a86d6d8b7d4e4ad4ce9985340e861f82abcfb121ba5dd8441fa.webp#styled-from=5d095ac64945a010d68af805733b3dc054a35b752cdc3c994bfe6a61784fcf06"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 143,
+      "uid": "moroz-dd80e988f76e8cc99c1f",
+      "index": 10,
+      "expected_path": "f35f2f12e22556dba625b7d41f5ca687030d7af95e7c78dafc3ec035767248e4.webp",
+      "after": {
+        "path": "3c1a8d8d373b86c0abda21310de641d48282fc8e8d5a4bb0b7a02dc35e6b3ea7.webp",
+        "sha256": "3c1a8d8d373b86c0abda21310de641d48282fc8e8d5a4bb0b7a02dc35e6b3ea7",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/3c1a8d8d373b86c0abda21310de641d48282fc8e8d5a4bb0b7a02dc35e6b3ea7.webp#styled-from=f35f2f12e22556dba625b7d41f5ca687030d7af95e7c78dafc3ec035767248e4"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 2,
+      "uid": "921477712992",
+      "index": 11,
+      "expected_path": "727c1975a6c07cb23d62c3ea7c47660dfb3f65672e97dfddd899fb698d715e59.webp",
+      "after": {
+        "path": "340d3eec3a86cd3b81309e39e3707c9225d81dcbe11170b7234297dca057aaa2.webp",
+        "sha256": "340d3eec3a86cd3b81309e39e3707c9225d81dcbe11170b7234297dca057aaa2",
+        "width": 1086,
+        "height": 1448,
+        "caption": "",
+        "original_url": "https://davolshebnik.ru/media/340d3eec3a86cd3b81309e39e3707c9225d81dcbe11170b7234297dca057aaa2.webp#styled-from=42f427722d68ca5c160c584e3121efc3433866aa4729bd26d921715785a3d87d"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 129,
+      "uid": "108604714442",
+      "index": 12,
+      "expected_path": "e48545bff462c11740d043324e5b71719ab6e0ef24adc79ce1c4ae3b601abd27.webp",
+      "after": {
+        "path": "d823ee02fd448c64504738aa59da4665e16f9fd71a8d0fb7ca483dcb5be6a4e6.webp",
+        "sha256": "d823ee02fd448c64504738aa59da4665e16f9fd71a8d0fb7ca483dcb5be6a4e6",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/d823ee02fd448c64504738aa59da4665e16f9fd71a8d0fb7ca483dcb5be6a4e6.webp#styled-from=e48545bff462c11740d043324e5b71719ab6e0ef24adc79ce1c4ae3b601abd27"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 8,
+      "uid": "373431414553",
+      "index": 13,
+      "expected_path": "e49d70a57ff6eb2a89b895fd426f0483000310cf1ed9b33166f8cd8a08d1d6e3.webp",
+      "after": {
+        "path": "05412a2090126d6e027a2eaa1af851f0424e929d7de10aa478323ee6056147f5.webp",
+        "sha256": "05412a2090126d6e027a2eaa1af851f0424e929d7de10aa478323ee6056147f5",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/05412a2090126d6e027a2eaa1af851f0424e929d7de10aa478323ee6056147f5.webp#styled-from=e49d70a57ff6eb2a89b895fd426f0483000310cf1ed9b33166f8cd8a08d1d6e3"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 12,
+      "uid": "285791791922",
+      "index": 14,
+      "expected_path": "172fdaf0fabe29572b0f29cd8398e12679b445ad95bbcb27af6d4238fecc2ad0.webp",
+      "after": {
+        "path": "1e8ee6937c8d377f3281534c97532fb69570bae845846dacf68e4851e26608c1.webp",
+        "sha256": "1e8ee6937c8d377f3281534c97532fb69570bae845846dacf68e4851e26608c1",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/1e8ee6937c8d377f3281534c97532fb69570bae845846dacf68e4851e26608c1.webp#styled-from=172fdaf0fabe29572b0f29cd8398e12679b445ad95bbcb27af6d4238fecc2ad0"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 14,
+      "uid": "970486417692",
+      "index": 15,
+      "expected_path": "97cf480c2c733c715a6e96a930851980cf6be6bf51c4e508ecae6dc1e437cbcc.webp",
+      "after": {
+        "path": "ce4f69e84f9fea0b755634c3fa72ab174f7414f32a7050119a5efe201056bddb.webp",
+        "sha256": "ce4f69e84f9fea0b755634c3fa72ab174f7414f32a7050119a5efe201056bddb",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/ce4f69e84f9fea0b755634c3fa72ab174f7414f32a7050119a5efe201056bddb.webp#styled-from=97cf480c2c733c715a6e96a930851980cf6be6bf51c4e508ecae6dc1e437cbcc"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 15,
+      "uid": "970486417692",
+      "index": 16,
+      "expected_path": "395926fc118859c9de6b2a178c477c4d6f87b581a3aae2ca8b55bc32e5e7db8f.webp",
+      "after": {
+        "path": "2e8b55a4ad295b9ef394bdf3236bab55008663b0d1798d9b5a29df12d707a299.webp",
+        "sha256": "2e8b55a4ad295b9ef394bdf3236bab55008663b0d1798d9b5a29df12d707a299",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример в комплекте",
+        "original_url": "https://davolshebnik.ru/media/2e8b55a4ad295b9ef394bdf3236bab55008663b0d1798d9b5a29df12d707a299.webp#styled-from=395926fc118859c9de6b2a178c477c4d6f87b581a3aae2ca8b55bc32e5e7db8f"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 17,
+      "uid": "412114513932",
+      "index": 17,
+      "expected_path": "da270089920fa48acac9ee0e5c6f295a3cffab96e13d85ab88103be6c80e4a5a.webp",
+      "after": {
+        "path": "a3ee6c35f8e85835b179341ec0b6229697e2545ee64fd03cdf0acbbd2759810a.webp",
+        "sha256": "a3ee6c35f8e85835b179341ec0b6229697e2545ee64fd03cdf0acbbd2759810a",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/a3ee6c35f8e85835b179341ec0b6229697e2545ee64fd03cdf0acbbd2759810a.webp#styled-from=da270089920fa48acac9ee0e5c6f295a3cffab96e13d85ab88103be6c80e4a5a"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 130,
+      "uid": "135239968252",
+      "index": 18,
+      "expected_path": "16c667070c41a7e067a10a8eca0185f20ea03a9f18899d0b2eafc8948258d6a4.webp",
+      "after": {
+        "path": "8ab6c5ecaea097fb8b597e31ce86d48409c4bdf3bae5911eec0b7a804a80c173.webp",
+        "sha256": "8ab6c5ecaea097fb8b597e31ce86d48409c4bdf3bae5911eec0b7a804a80c173",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/8ab6c5ecaea097fb8b597e31ce86d48409c4bdf3bae5911eec0b7a804a80c173.webp#styled-from=16c667070c41a7e067a10a8eca0185f20ea03a9f18899d0b2eafc8948258d6a4"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 20,
+      "uid": "856718114742",
+      "index": 19,
+      "expected_path": "94ba19711fa494129df54d32b24960e5578d5082d5157691b929f35734cf68e6.webp",
+      "after": {
+        "path": "2aee3981e1868b0996900796774a96408115d58c0967824687a0abdc333660f5.webp",
+        "sha256": "2aee3981e1868b0996900796774a96408115d58c0967824687a0abdc333660f5",
+        "width": 1086,
+        "height": 1448,
+        "caption": "",
+        "original_url": "https://davolshebnik.ru/media/2aee3981e1868b0996900796774a96408115d58c0967824687a0abdc333660f5.webp#styled-from=93e41140ef539613fa581cc96b01abed1b6896ce11243a990029f2124c006fe9"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 22,
+      "uid": "960756491822",
+      "index": 20,
+      "expected_path": "ecd57887d4815dbdf6578cc9f7d3ee320c18b0aa92fa9fd420093c758af2bf20.webp",
+      "after": {
+        "path": "023d02fb335398304cb764c6b5185f6f5edfde847c78968bd87290e0ad15e1e7.webp",
+        "sha256": "023d02fb335398304cb764c6b5185f6f5edfde847c78968bd87290e0ad15e1e7",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/023d02fb335398304cb764c6b5185f6f5edfde847c78968bd87290e0ad15e1e7.webp#styled-from=ecd57887d4815dbdf6578cc9f7d3ee320c18b0aa92fa9fd420093c758af2bf20"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 132,
+      "uid": "307888467832",
+      "index": 22,
+      "expected_path": "d754e918983cc84f93c88392985ccd2fd721c1cdb9ef808df6328d8da553c36b.webp",
+      "after": {
+        "path": "16dd1fbf95a8dd0a7da40897399575f391c302dd542eedb79fc32e6893160889.webp",
+        "sha256": "16dd1fbf95a8dd0a7da40897399575f391c302dd542eedb79fc32e6893160889",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/16dd1fbf95a8dd0a7da40897399575f391c302dd542eedb79fc32e6893160889.webp#styled-from=d754e918983cc84f93c88392985ccd2fd721c1cdb9ef808df6328d8da553c36b"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 28,
+      "uid": "424433553012",
+      "index": 23,
+      "expected_path": "e4b78c16eed9ba9f45e972882567c46771ad9021d8fdbc84eee16a74ffa62ca8.webp",
+      "after": {
+        "path": "40c6a09e1c0f4f3404a8f0e6c755c4778d27329285e41e21b54b96f03e287c6d.webp",
+        "sha256": "40c6a09e1c0f4f3404a8f0e6c755c4778d27329285e41e21b54b96f03e287c6d",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/40c6a09e1c0f4f3404a8f0e6c755c4778d27329285e41e21b54b96f03e287c6d.webp#styled-from=e4b78c16eed9ba9f45e972882567c46771ad9021d8fdbc84eee16a74ffa62ca8"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 30,
+      "uid": "769940475922",
+      "index": 24,
+      "expected_path": "e30ed4aaef6dbe9c7ebe346edc6f61b388421c5449a140388537b2abdeb4b93f.webp",
+      "after": {
+        "path": "a27591ac7d1b9a085ef3dec630df9d66f1472708177e9f1d1e1f418963340321.webp",
+        "sha256": "a27591ac7d1b9a085ef3dec630df9d66f1472708177e9f1d1e1f418963340321",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/a27591ac7d1b9a085ef3dec630df9d66f1472708177e9f1d1e1f418963340321.webp#styled-from=e30ed4aaef6dbe9c7ebe346edc6f61b388421c5449a140388537b2abdeb4b93f"
+      },
+      "requires_alpha": false
+    },
+    {
+      "image_id": 32,
+      "uid": "146499419572",
+      "index": 25,
+      "expected_path": "a4ec70b6f3f4788421250f45e80de0f10696b383e64a009ba85043ef0321e328.webp",
+      "after": {
+        "path": "98852cec144063d04a4d7f93daf63cae20ee1434df88289659eae31ca6dad974.webp",
+        "sha256": "98852cec144063d04a4d7f93daf63cae20ee1434df88289659eae31ca6dad974",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Пример на человеке",
+        "original_url": "https://davolshebnik.ru/media/98852cec144063d04a4d7f93daf63cae20ee1434df88289659eae31ca6dad974.webp#styled-from=a4ec70b6f3f4788421250f45e80de0f10696b383e64a009ba85043ef0321e328"
+      },
+      "requires_alpha": false
+    }
+  ]
+}

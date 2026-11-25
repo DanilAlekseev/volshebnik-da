@@ -1,0 +1,16 @@
+[Unit]
+Description=DaVolshebnik isolated PostgreSQL
+
+[Service]
+Type=simple
+WorkingDirectory=/home/danil/volshebnik_da
+ExecStart=/usr/lib/postgresql/16/bin/postgres -D /home/danil/volshebnik_da/.runtime/postgres -k /home/danil/volshebnik_da/.runtime/pg-socket -p 18436 -h "" -c unix_socket_permissions=0700
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=60
+KillSignal=SIGINT
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

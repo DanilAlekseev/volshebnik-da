@@ -1,0 +1,34 @@
+{% extends 'shop/base.html' %}
+{% block content %}
+<section class="wrap portal-shell">
+  <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="{% url 'account' %}">Мой кабинет</a><span aria-hidden="true">/</span><span>Обращение</span></nav>
+  <p class="intro-line">№ {{ inquiry.id|stringformat:'s'|slice:':8' }} · {{ inquiry.created_at|date:'d.m.Y H:i' }}</p>
+  <h1>{{ inquiry.get_request_type_display }}</h1>
+  <section class="order-overview" aria-labelledby="order-state-heading">
+    <div class="order-overview-header"><div><p class="section-label">{% if inquiry.confirmed_offer or order_summary %}Текущий этап заказа{% else %}Текущий этап обращения{% endif %}</p><h2 class="order-state" id="order-state-heading">{% if order_summary %}{{ order_summary.label }}{% else %}{{ inquiry.get_client_status_display }}{% endif %}</h2><p class="order-next">{{ next_step }}</p></div></div>
+    {% if progress and not order_summary %}<ol class="order-progress" aria-label="Путь обращения к заказу">{% for step in progress %}<li class="{{ step.state }}" {% if step.current %}aria-current="step"{% endif %}>{{ step.label }}</li>{% endfor %}</ol>{% endif %}
+    {% if inquiry.confirmed_offer %}<p class="order-reference">Историческая отметка менеджера (не подтверждение оплаты по новым правилам): {{ inquiry.order_confirmed_at|date:'d.m.Y H:i' }} по предложению версии {{ inquiry.confirmed_offer.version }}{% if inquiry.confirmed_terms %}. <a href="{{ inquiry.confirmed_terms.get_absolute_url }}">Условия — редакция № {{ inquiry.confirmed_terms.number }}</a>{% endif %}.</p>{% endif %}
+  </section>
+  {% if production_orders %}<section class="portal-panel"><h2>Заказы производителям</h2>{% for order in production_orders %}<article class="production-order"><p class="section-label">№ {{ order.id|stringformat:'s'|slice:':8' }} · {{ order.manufacturer.name }}</p><h3>{{ order.get_status_display }}</h3><p>Предложение — версия {{ order.offer.version }}. Договор и оплата — напрямую производителю.</p>{% if order.full_paid_at %}<p>Полная оплата поступила: {{ order.full_paid_at|date:'d.m.Y H:i' }}. Срок изготовления: {{ order.production_days }} рабочих дней, до {{ order.production_due|date:'d.m.Y' }}. Доставка учитывается отдельно.</p>{% else %}<p>Подтверждения полной предоплаты пока нет. Срок изготовления ещё не начат.</p>{% endif %}{% if order.shipped_at %}<p>Отправлено: {{ order.shipped_at|date:'d.m.Y' }}.</p>{% endif %}{% if order.received_at %}<p>Получено: {{ order.received_at|date:'d.m.Y' }}. Гарантия производителя — до {{ order.warranty_until|date:'d.m.Y' }}. Клуб остаётся на связи по вопросам сопровождения.</p>{% endif %}{% if order.status == 'review' %}<p class="notice">Требуется сверка подтверждений. Исторические даты сохранены; актуальные условия уточнит менеджер.</p>{% endif %}</article>{% endfor %}</section>{% endif %}
+  {% if error %}<p role="alert" class="form-error">{{ error }}</p>{% endif %}
+  <div class="portal-grid detail-grid">
+    <div class="detail-main">
+      {% if offer_entries %}{% for entry in offer_entries %}{% with offer=entry.offer decision=entry.decision can_decide=entry.can_decide offers=entry.offers %}{% include 'shop/account/offer.html' %}{% endwith %}{% endfor %}{% else %}{% include 'shop/account/offer.html' %}{% endif %}
+      <details class="characteristics history-section" {% if history_open %}open{% endif %}>
+        <summary>История и сообщения<span>Обсуждение, решения и все изменения этапов</span></summary>
+        <ol class="portal-timeline">{% for entry in events %}<li><p class="intro-line">{{ entry.created_at|date:'d.m.Y H:i' }} · {% if entry.event_type == 'client_decision' or entry.event_type == 'client_message' %}Вы{% else %}Клуб{% endif %}</p><p>{{ entry.text|linebreaksbr }}</p></li>{% empty %}<li><p>Обращение зарегистрировано {{ inquiry.created_at|date:'d.m.Y' }}.</p></li>{% endfor %}</ol>
+      </details>
+    </div>
+    <aside class="detail-aside" aria-label="Модель, документы и связь с клубом">
+      <section class="portal-panel"><h2>Ваша идея</h2>
+        {% for item in inquiry.items.all %}<div class="idea-product">{% if item.product and item.product.cover %}<img src="{{ item.product.cover.thumbnail_url }}" width="76" height="76" alt="" loading="lazy">{% endif %}<div><h3>{{ item.title|cut:' из белого золота' }}</h3><p>Код модели: {{ item.product_uid }}</p></div></div>{% if item.note %}<p class="idea-details">{{ item.note|linebreaksbr }}</p>{% endif %}{% endfor %}
+        {% if inquiry.message %}<p class="idea-details">{{ inquiry.message|linebreaksbr }}</p>{% endif %}
+        {% for key,value in inquiry.gift_context.items %}{% if value %}<p class="idea-details">{% if key == 'recipient' %}Кому{% elif key == 'occasion' %}Повод{% elif key == 'budget' %}Бюджет{% endif %}: {{ value }}</p>{% endif %}{% endfor %}
+        <p class="idea-note">Пожелания уточняются с производством. Подтверждённое исполнение фиксируется в предложении.</p>
+      </section>
+      {% if documents %}<section class="portal-panel"><h2>Ваши документы</h2>{% for document in documents %}<div class="document-link"><span class="document-symbol" aria-hidden="true">{% include 'shop/icon.html' with icon='document' %}<span>{{ document.file_type }}</span></span><div><a href="{% url 'account_document' document.id %}" aria-label="Скачать: {{ document.title }}" title="Скачать документ"><span class="document-title">{{ document.title }}</span> {% include 'shop/icon.html' with icon='download' %}</a>{% if document.offer %}<small>Предложение, версия {{ document.offer.version }}</small>{% endif %}</div></div>{% endfor %}</section>{% endif %}
+      <section class="portal-panel"><h2>Написать клубу</h2><form method="post" class="portal-form">{% csrf_token %}<input type="hidden" name="action" value="comment"><input type="hidden" name="key" value="{{ comment_key }}"><label>Что хотите уточнить?<textarea name="comment" rows="4" maxlength="2000" required>{% if request.POST.action == 'comment' %}{{ request.POST.comment }}{% endif %}</textarea></label><button class="button secondary">Отправить сообщение</button><p class="subtle">Сообщение сохранится в истории обращения.</p></form></section>
+    </aside>
+  </div>
+</section>
+{% endblock %}

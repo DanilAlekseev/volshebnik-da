@@ -1,0 +1,11 @@
+[Unit]
+Description=DaVolshebnik database and media backup
+After=volshebnik-db.service
+Requires=volshebnik-db.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/danil/volshebnik_da
+ExecStart=/bin/sh /home/danil/volshebnik_da/scripts/backup.sh
+UMask=0077
+NoNewPrivileges=true

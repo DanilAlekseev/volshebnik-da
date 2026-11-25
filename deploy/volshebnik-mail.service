@@ -1,0 +1,14 @@
+[Unit]
+Description=DaVolshebnik pending email notifications
+After=volshebnik-db.service
+Requires=volshebnik-db.service
+ConditionPathExists=/home/danil/volshebnik_da/.runtime/mail-ready
+
+[Service]
+Type=oneshot
+TimeoutStartSec=10min
+WorkingDirectory=/home/danil/volshebnik_da
+EnvironmentFile=-/home/danil/volshebnik_da/.runtime/site.env
+ExecStart=/home/danil/volshebnik_da/.venv/bin/python manage.py deliver_inquiries
+UMask=0077
+NoNewPrivileges=true

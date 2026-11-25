@@ -1,0 +1,29 @@
+{% extends 'shop/base.html' %}
+{% block content %}
+<section class="wrap portal-shell">
+  <div class="section-heading">
+    <div><p class="intro-line">{{ client.email }}</p><h1>Мой кабинет</h1></div>
+    <form action="{% url 'account_logout' %}" method="post">{% csrf_token %}<button class="text-button">Выйти</button></form>
+  </div>
+  <div class="portal-banner">
+    <div><h2>Ваш путь к подарку</h2><p>Обращения, предложения и документы — всё рядом.</p></div>
+    <div class="account-status"><span>Ваш статус</span><strong>{% if membership %}Участник клуба{% else %}Клиент{% endif %}{% if client.is_customer %} · Заказчик{% endif %}</strong></div>
+  </div>
+  <p class="membership-note">Участие в клубе начинается при регистрации и сохраняется независимо от заказов.{% if membership.registration_at %} Дата регистрации: {{ membership.registration_at|date:'d.m.Y' }}.{% endif %} Статус заказчика возникает после подтверждённого поступления полной оплаты производителю.</p>
+  <div class="inquiry-section-heading"><h2>Мои обращения</h2><button class="button secondary" data-inquire="general">Обсудить новый подарок</button></div>
+  <div class="inquiry-list">
+    {% for inquiry in inquiries %}
+    <a class="inquiry-tile" href="{% url 'account_detail' inquiry.id %}">
+      <div>
+        <p class="intro-line inquiry-meta">№ {{ inquiry.id|stringformat:'s'|slice:':8' }} · {{ inquiry.created_at|date:'d.m.Y' }}</p>
+        <h3>{{ inquiry.get_request_type_display }}</h3>
+        <p>{% for item in inquiry.items.all %}{{ item.title }}{% if not forloop.last %}, {% endif %}{% empty %}Идея подарка{% endfor %}</p>
+      </div>
+      <div><p class="section-label">Текущий этап</p><span class="status-text">{{ inquiry.stage_label }}</span><p class="subtle">{{ inquiry.next_step }}</p><span class="text-link">Открыть обращение</span></div>
+    </a>
+    {% empty %}
+    <div class="portal-panel"><h3>Начнём с вашей идеи</h3><p>После обращения оно появится здесь. Если вы уже писали клубу, убедитесь, что вошли с тем же email.</p><p><a class="button primary" href="{% url 'catalog' %}">Смотреть украшения</a></p></div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

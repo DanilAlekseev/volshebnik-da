@@ -1,0 +1,1702 @@
+{
+  "captured_date": "2026-11-12",
+  "projectid": "863014",
+  "products": [
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "921477712992",
+      "external_id": "TxElr9otIUl72G7jYPgT",
+      "sku": null,
+      "display_code": "VD-712992",
+      "title": "Кольцо из белого золота с бриллиантом",
+      "visible": true,
+      "sort": 1000500,
+      "categories": [
+        {
+          "source_uid": "965699877342",
+          "title": "КОЛЬЦА"
+        },
+        {
+          "source_uid": "946644883883",
+          "title": "ХИТЫ"
+        }
+      ],
+      "price": {
+        "mode": "from",
+        "amount": 50000,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Кольцо из белого золота с бриллиантом. Модель может быть изготовлена с учётом нужного размера и пожеланий к параметрам вставки. Точный вес металла, характеристики камня, срок и итоговая стоимость уточняются после консультации.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3339-3931-4233-b166-613035393361/f33226a3c82d14efb2cc996ad40d90aa.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor6565-6436-4731-b130-303735376564/a41645f76203007fbcabf3f22cd485c6.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Кольцо"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Стоимость от",
+          "value": "50 000 ₽"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллиант"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Цена «от» относится к базовой комплектации. Итоговая стоимость зависит от размера, веса металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/main",
+        "linked_page_id": "138611766",
+        "linked_category_uid": "946644883883",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "836580342752",
+      "external_id": "sio4Xx2DoBEVe6ZtYSHH",
+      "sku": null,
+      "display_code": "VD-342752",
+      "title": "Кольцо из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1000600,
+      "categories": [
+        {
+          "source_uid": "965699877342",
+          "title": "КОЛЬЦА"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Кольцо из белого золота с бриллиантами. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3332-3863-4432-b865-383462643736/9c81395432dc1a5380595236ec587318.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Кольцо"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "3,0 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Основная вставка",
+          "value": "Бриллиант — Огранка: Круг, количество: 1 шт, цвет: Бесцветный, вес: 2,0 ct"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Груша, количество: 2 шт, цвет: Бесцветный, вес: 0,8 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "108604714442",
+      "external_id": "Oup5eitZlr9V2MGXGIeS",
+      "sku": null,
+      "display_code": "VD-714442",
+      "title": "Кольцо из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1000700,
+      "categories": [
+        {
+          "source_uid": "965699877342",
+          "title": "КОЛЬЦА"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Кольцо из белого золота с бриллиантами. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor6434-3334-4331-a563-666438353534/6910764ff3c9ca0aa11341e5be878ef4.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Кольцо"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "3,4 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллиант — Огранка: Круг, количество: 5 шт, цвет: Бесцветный, вес: 2,0 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "287837335682",
+      "external_id": "pYrZTokV7Gl2OhpXgrRo",
+      "sku": null,
+      "display_code": "VD-335682",
+      "title": "Кольцо из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1000800,
+      "categories": [
+        {
+          "source_uid": "965699877342",
+          "title": "КОЛЬЦА"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Кольцо из белого золота с бриллиантами. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3130-3433-4563-b639-346564656565/c0f52d655612971bd9fa1f29e6dbe2fe.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Кольцо"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "3,5 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Основная вставка",
+          "value": "Бриллиант — Огранка: Принцесса, количество: 1 шт, цвет: Бесцветный, вес: 2,0 ct"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Трапеция, количество: 2 шт, цвет: Бесцветный, вес: 1,0 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "945747414892",
+      "external_id": "Z1r4lVivplDykYKS6hbA",
+      "sku": null,
+      "display_code": "VD-414892",
+      "title": "Кольцо из белого золота с бриллиантом",
+      "visible": true,
+      "sort": 1000900,
+      "categories": [
+        {
+          "source_uid": "965699877342",
+          "title": "КОЛЬЦА"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Кольцо из белого золота с бриллиантом. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor6433-3230-4431-a561-386533336433/a1e90f1c1554e35bfeec0e3bd89ea86a.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Кольцо"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "2,6 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллиант — Огранка: Принцесса, количество: 1 шт, цвет: Бесцветный, вес: 1,0 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "373431414553",
+      "external_id": "OiJKSkC1O1NdPehdNuhy",
+      "sku": null,
+      "display_code": "VD-414553",
+      "title": "Кольцо из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1001050,
+      "categories": [
+        {
+          "source_uid": "946644883883",
+          "title": "ХИТЫ"
+        },
+        {
+          "source_uid": "965699877342",
+          "title": "КОЛЬЦА"
+        }
+      ],
+      "price": {
+        "mode": "from",
+        "amount": 100000,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Кольцо из белого золота с бриллиантами, доступное к изготовлению по индивидуальному запросу. Размер, характеристики вставок, вес изделия, срок и итоговая стоимость согласовываются после консультации.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3032-6332-4465-b034-633537306637/573cf32f7d912aea0eef12e8d9f63c01.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor6633-3835-4966-a431-653563636439/ad23f2c36f47de4f877ee52a626369c3.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Кольцо"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Стоимость от",
+          "value": "100 000 ₽"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллианты"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Цена «от» относится к базовой комплектации. Итоговая стоимость зависит от размера, веса металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/main",
+        "linked_page_id": "138611766",
+        "linked_category_uid": "946644883883",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "336864122612",
+      "external_id": "6ZxA6kCtuKibchsd953k",
+      "sku": null,
+      "display_code": "VD-122612",
+      "title": "Кольцо из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1001100,
+      "categories": [
+        {
+          "source_uid": "965699877342",
+          "title": "КОЛЬЦА"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Кольцо из белого золота с бриллиантами. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3732-3265-4234-b930-393965663563/cb766387551bfffd37ba60c45e23b4ed.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Кольцо"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "4,0 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Основная вставка",
+          "value": "Бриллиант — Огранка: Сердце, количество: 1 шт, цвет: На выбор, вес: 3,2 ct"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Трапеция, количество: 2 шт, цвет: Бесцветный, вес: 0,6 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "769004035942",
+      "external_id": "7rvlNXofg7eAPBtPn35h",
+      "sku": null,
+      "display_code": "VD-035942",
+      "title": "Кольцо из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1001200,
+      "categories": [
+        {
+          "source_uid": "965699877342",
+          "title": "КОЛЬЦА"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Кольцо из белого золота с бриллиантами. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3135-6230-4561-a339-386265356231/42d7caae388dbe35685b04ddbaf0f846.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Кольцо"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "7,0 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллиант — Огранка: Октагон, количество: 7 шт, цвет: Бесцветный, вес: 8,0 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "285791791922",
+      "external_id": "1NcdE22GOITyks6m5Xom",
+      "sku": null,
+      "display_code": "VD-791922",
+      "title": "Кольцо из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1001300,
+      "categories": [
+        {
+          "source_uid": "965699877342",
+          "title": "КОЛЬЦА"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Кольцо из белого золота с бриллиантами. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor6362-3663-4131-b534-333131306463/dd00f40404d2fb4ed72bfefe782f827d.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor6433-6663-4731-b261-346231303730/3b3504270727eecae76169827a69cc0f.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Кольцо"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "3,7 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Основная вставка",
+          "value": "Бриллиант — Огранка: Круг, количество: 1 шт, цвет: Бесцветный, вес: На выбор"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Круг, количество: 18 шт, цвет: Бесцветный, вес: 0,15 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "970486417692",
+      "external_id": "G63ztEAaGtZ5tVvAJH44",
+      "sku": null,
+      "display_code": "VD-417692",
+      "title": "Кольцо из белого золота с бриллиантами и изумрудом",
+      "visible": true,
+      "sort": 1001400,
+      "categories": [
+        {
+          "source_uid": "965699877342",
+          "title": "КОЛЬЦА"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Кольцо из белого золота с бриллиантами и изумрудом. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3635-3863-4034-b061-373764666236/857fddece72a1434a3a61fcba67bbfe0.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor3334-3933-4130-b130-633239626630/ac5d9fa474153390130280a8b224b803.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor3236-3630-4834-b162-313138356232/89d44452aa6e822e43bf1a512053a3e5.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Кольцо"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "3,23 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Основная вставка",
+          "value": "Изумруд — Огранка: Октагон, количество: 1 шт, цвет: Зеленый, вес: 1,49 ct"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Груша, количество: 2 шт, цвет: Бесцветный, вес: 0,2 ct"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Маркиз, количество: 4 шт, цвет: Бесцветный, вес: 0,4 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "412114513932",
+      "external_id": "KlCspuCGINC6gYAEl44N",
+      "sku": null,
+      "display_code": "VD-513932",
+      "title": "Колье из белого золота с бриллиантом",
+      "visible": true,
+      "sort": 1001500,
+      "categories": [
+        {
+          "source_uid": "821867438882",
+          "title": "КОЛЬЕ"
+        },
+        {
+          "source_uid": "946644883883",
+          "title": "ХИТЫ"
+        }
+      ],
+      "price": {
+        "mode": "from",
+        "amount": 200000,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Колье из белого золота с бриллиантом. Длина, параметры вставки, вес металла, срок изготовления и итоговая стоимость уточняются индивидуально после обсуждения заказа.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor6533-3965-4831-b136-323837303565/ce294339f58211f67ba9efe045e8aecf.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor6535-6234-4237-b963-623664313238/9cdb20e132a15d4561e930e4facb442e.jpg"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Колье"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Стоимость от",
+          "value": "200 000 ₽"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллиант"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Цена «от» относится к базовой комплектации. Итоговая стоимость зависит от размера, веса металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/main",
+        "linked_page_id": "138611766",
+        "linked_category_uid": "946644883883",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "135239968252",
+      "external_id": "nCFfKpJAyJiTUsZcRx4k",
+      "sku": null,
+      "display_code": "VD-968252",
+      "title": "Браслет из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1001600,
+      "categories": [
+        {
+          "source_uid": "457510225662",
+          "title": "БРАСЛЕТЫ"
+        }
+      ],
+      "price": {
+        "mode": "from",
+        "amount": 200000,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Браслет из белого золота с бриллиантами. Размер, вес металла, характеристики и количество вставок, срок изготовления и итоговая стоимость уточняются при оформлении заявки.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor6336-3239-4833-a564-656562633933/c10971bee3a2afd7be8ce8609a69e1ff.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Браслет"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Стоимость от",
+          "value": "200 000 ₽"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллианты"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Цена «от» относится к базовой комплектации. Итоговая стоимость зависит от размера, веса металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "856718114742",
+      "external_id": "hvdadIcT0SenptCDNVUY",
+      "sku": null,
+      "display_code": "VD-114742",
+      "title": "Браслет из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1001700,
+      "categories": [
+        {
+          "source_uid": "457510225662",
+          "title": "БРАСЛЕТЫ"
+        },
+        {
+          "source_uid": "946644883883",
+          "title": "ХИТЫ"
+        }
+      ],
+      "price": {
+        "mode": "from",
+        "amount": 200000,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Браслет из белого золота с бриллиантами, доступный к изготовлению по индивидуальному запросу. Параметры модели, размер, характеристики камней, срок и окончательная стоимость согласовываются после консультации.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3336-6466-4762-b233-306132616136/42a7269d66ee6ef4b4b1fda7c13ef12f.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor3033-3935-4863-a138-343839346430/12f64aa0eb580ac347090e3726d0867f.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Браслет"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Стоимость от",
+          "value": "200 000 ₽"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллианты"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Цена «от» относится к базовой комплектации. Итоговая стоимость зависит от размера, веса металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/main",
+        "linked_page_id": "138611766",
+        "linked_category_uid": "946644883883",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "960756491822",
+      "external_id": "almDlOeFdj5nesVylPIJ",
+      "sku": null,
+      "display_code": "VD-491822",
+      "title": "Серьги из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1001800,
+      "categories": [
+        {
+          "source_uid": "437100191512",
+          "title": "СЕРЬГИ"
+        },
+        {
+          "source_uid": "946644883883",
+          "title": "ХИТЫ"
+        }
+      ],
+      "price": {
+        "mode": "from",
+        "amount": 70000,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Серьги из белого золота с бриллиантами. Вес изделия, характеристики и количество вставок, тип застёжки, срок изготовления и итоговая стоимость уточняются после консультации.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3439-3064-4431-b161-373833616266/275155cba30ae78e90df44fdab30bea4.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor3633-6639-4430-a331-333162643232/17cf796117542bca867851afe436da4d.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Серьги"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Стоимость от",
+          "value": "70 000 ₽"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллианты"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Цена «от» относится к базовой комплектации. Итоговая стоимость зависит от размера, веса металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/main",
+        "linked_page_id": "138611766",
+        "linked_category_uid": "946644883883",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "473649449412",
+      "external_id": "YvuykIAXkIuoEzVoGnZ2",
+      "sku": null,
+      "display_code": "VD-449412",
+      "title": "Серьги из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1001900,
+      "categories": [
+        {
+          "source_uid": "437100191512",
+          "title": "СЕРЬГИ"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Серьги из белого золота с бриллиантами. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor6137-3465-4534-b836-626238316336/ffe314e42bc3bf92533755d1bf1d2253.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor6634-6538-4261-b564-323363623561/96b29af429f518053196ef56ab044822.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Серьги"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "1,2 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллиант — Огранка: Круг, количество: 2 шт, цвет: Бесцветный, вес: 2,0 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "826055975612",
+      "external_id": "3GEm5xH5OOAzE4kG5l2Y",
+      "sku": null,
+      "display_code": "VD-975612",
+      "title": "Серьги из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1002000,
+      "categories": [
+        {
+          "source_uid": "437100191512",
+          "title": "СЕРЬГИ"
+        }
+      ],
+      "price": {
+        "mode": "from",
+        "amount": 200000,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Серьги из белого золота с бриллиантами, доступные к изготовлению по индивидуальному запросу. Характеристики камней, вес изделия, тип застёжки, срок и окончательная стоимость согласовываются при оформлении заявки.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3833-6565-4064-a535-343039383031/bf316e319aa429e4828fc82175f5b9ff.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Серьги"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Стоимость от",
+          "value": "200 000 ₽"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллианты"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Цена «от» относится к базовой комплектации. Итоговая стоимость зависит от размера, веса металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "307888467832",
+      "external_id": "D0Y5N7pel8XtgimxEUa1",
+      "sku": null,
+      "display_code": "VD-467832",
+      "title": "Серьги из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1002100,
+      "categories": [
+        {
+          "source_uid": "437100191512",
+          "title": "СЕРЬГИ"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Серьги из белого золота с бриллиантами. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3761-3939-4065-b461-396637373132/dbb20febf2cec54593e2bb5199251c4f.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Серьги"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "3,2 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Основная вставка",
+          "value": "Бриллиант — Огранка: Круг, количество: 2 шт, цвет: Бесцветный, вес: На выбор"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Круг, количество: 18 шт, цвет: Бесцветный, вес: На выбор"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "424433553012",
+      "external_id": "NhUfAvC5Iyn933tvYr1n",
+      "sku": null,
+      "display_code": "VD-553012",
+      "title": "Серьги из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1002200,
+      "categories": [
+        {
+          "source_uid": "437100191512",
+          "title": "СЕРЬГИ"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Серьги из белого золота с бриллиантами. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3130-3435-4331-b736-373836613865/0ec70671cf59971814c1569192bdb8e7.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor3833-3530-4831-b233-383838643866/d224444e99ed541ce2d5e7b80514e832.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Серьги"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "3,5 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Основная вставка",
+          "value": "Бриллиант — Огранка: Кушон, количество: 2 шт, цвет: Желтый, вес: 2,0 ct"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Круг, количество: 36 шт, цвет: Бесцветный, вес: 0,5 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "769940475922",
+      "external_id": "bjPej1nssjU5nTMP70nl",
+      "sku": null,
+      "display_code": "VD-475922",
+      "title": "Серьги из белого золота с бриллиантами",
+      "visible": true,
+      "sort": 1002300,
+      "categories": [
+        {
+          "source_uid": "437100191512",
+          "title": "СЕРЬГИ"
+        },
+        {
+          "source_uid": "946644883883",
+          "title": "ХИТЫ"
+        }
+      ],
+      "price": {
+        "mode": "from",
+        "amount": 200000,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Серьги из белого золота с бриллиантами. Параметры вставок и металла, тип застёжки, срок изготовления и итоговая стоимость определяются индивидуально после консультации.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor3236-3338-4239-a661-656432386439/59190451ff4b45cfd3af6ff1c16c36bc.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor3738-3365-4232-b964-333434666630/a5ae1a1d00247c5bbb6d9dcba19e4143.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Серьги"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Стоимость от",
+          "value": "200 000 ₽"
+        },
+        {
+          "title": "Вставка",
+          "value": "Бриллианты"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Цена «от» относится к базовой комплектации. Итоговая стоимость зависит от размера, веса металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/main",
+        "linked_page_id": "138611766",
+        "linked_category_uid": "946644883883",
+        "buttonlink": null
+      }
+    },
+    {
+      "source_system": "tilda",
+      "source_project_id": "863014",
+      "source_uid": "146499419572",
+      "external_id": "dxd7h6bNZMojpbn1RvoL",
+      "sku": null,
+      "display_code": "VD-419572",
+      "title": "Серьги из белого золота с бриллиантами и изумрудами",
+      "visible": true,
+      "sort": 1002400,
+      "categories": [
+        {
+          "source_uid": "437100191512",
+          "title": "СЕРЬГИ"
+        }
+      ],
+      "price": {
+        "mode": "on_request",
+        "amount": null,
+        "currency": "RUB",
+        "is_final": false
+      },
+      "description_html": "<p>Серьги из белого золота с бриллиантами и изумрудами. Белое золото 585 пробы, покрытие — родирование. Размер и параметры вставок подбираются индивидуально.</p>",
+      "detail_html": "",
+      "content_approval": "Current Tilda content; editorial additions and manufacturing claims require owner review.",
+      "images": [
+        {
+          "img": "https://static.tildacdn.com/stor6434-6164-4466-a261-623462313562/2867a9afee5e630524ef2678266a8172.webp"
+        },
+        {
+          "img": "https://static.tildacdn.com/stor3236-3630-4834-b162-313138356232/89d44452aa6e822e43bf1a512053a3e5.webp"
+        }
+      ],
+      "characteristics": [
+        {
+          "title": "Тип изделия",
+          "value": "Серьги"
+        },
+        {
+          "title": "Для кого",
+          "value": "Для женщин"
+        },
+        {
+          "title": "Металл",
+          "value": "Белое золото"
+        },
+        {
+          "title": "Вес металла",
+          "value": "4,08 г"
+        },
+        {
+          "title": "Проба",
+          "value": "585"
+        },
+        {
+          "title": "Покрытие",
+          "value": "Родирование"
+        },
+        {
+          "title": "Основная вставка",
+          "value": "Изумруд — Огранка: Октагон, количество: 2 шт, цвет: Зеленый, вес: 2,78 ct"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Октагон, количество: 2 шт, цвет: Бесцветный, вес: 2,0 ct"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Груша, количество: 2 шт, цвет: Бесцветный, вес: 0,21 ct"
+        },
+        {
+          "title": "Дополнительная вставка",
+          "value": "Бриллиант — Огранка: Маркиз, количество: 4 шт, цвет: Бесцветный, вес: 0,4 ct"
+        },
+        {
+          "title": "Стоимость",
+          "value": "Индивидуальный расчёт"
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Индивидуальное изготовление",
+          "type": "text",
+          "data": "<p>После заявки специалист уточнит размер, параметры вставок, желаемый срок и особенности исполнения. Отправка запроса не обязывает к покупке.</p>"
+        },
+        {
+          "title": "Как формируется стоимость",
+          "type": "text",
+          "data": "<p>Стоимость рассчитывается индивидуально после выбора размера, параметров металла и характеристик камней.</p>"
+        }
+      ],
+      "properties": [],
+      "options": [],
+      "editions": [],
+      "legacy_source": {
+        "linked_page_url": "https://davolshebnik.ru/catalog",
+        "linked_page_id": "104185506",
+        "linked_category_uid": "921459071252",
+        "buttonlink": null
+      }
+    }
+  ]
+}

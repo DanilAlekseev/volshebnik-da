@@ -1,0 +1,10 @@
+{% with alternate=product.card_alternate %}
+<a class="product-image" href="{{ product.get_absolute_url }}" data-product-link>
+  <span class="card-photo-stage">
+    {% if product.cover %}<img src="{{ product.cover.thumbnail_url }}" srcset="{{ product.cover.srcset }}" sizes="(max-width:1000px) 48vw, 25vw" data-source-width="{{ product.cover.width }}" data-source-height="{{ product.cover.height }}" alt="{{ product.title }}" loading="lazy" width="600" height="600">{% endif %}
+    {% if alternate and not alternate.is_worn_photo %}<span class="card-alternate" aria-hidden="true"><img src="{{ alternate.thumbnail_url }}" srcset="{{ alternate.srcset }}" sizes="(max-width:1000px) 48vw, 25vw" data-source-width="{{ alternate.width }}" data-source-height="{{ alternate.height }}" alt="" loading="lazy" draggable="false" data-card-alternate></span>{% endif %}
+  </span>
+  {% if alternate.is_worn_photo %}<span class="card-alternate card-alternate--worn" aria-hidden="true"><img src="{{ alternate.thumbnail_url }}" srcset="{{ alternate.srcset }}" sizes="(max-width:1000px) 50vw, 25vw" data-source-width="{{ alternate.width }}" data-source-height="{{ alternate.height }}" alt="" loading="lazy" decoding="async" draggable="false" data-card-alternate data-worn-photo></span>{% endif %}
+  <span class="image-hint">Рассмотреть</span>
+</a>
+{% endwith %}
